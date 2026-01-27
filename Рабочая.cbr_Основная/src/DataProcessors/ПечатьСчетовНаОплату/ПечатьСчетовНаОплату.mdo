@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f5047029-2c31-4a0d-9e4a-a577f216de49" extendedConfigurationObject="32397654-efcb-4ed3-ae6b-309c4a503ab6">
+  <producedTypes>
+    <objectType typeId="013f918c-bd2d-4fe4-9b69-56f8e4287f01" valueTypeId="6ae94cef-ba02-4098-843c-8dd2f551d95b"/>
+    <managerType typeId="a502545f-7673-4076-ac64-60b352dd344b" valueTypeId="51fe6f7b-165f-4c8b-b2e6-fb8c5f47beb7"/>
+  </producedTypes>
+  <name>ПечатьСчетовНаОплату</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <templates uuid="53743364-ebc4-41e1-ba17-3909cb6814f3" extendedConfigurationObject="1e4d32d5-fd52-4c77-badd-bbb7181bd126">
+    <name>ПФ_MXL_Invoice</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+  </templates>
+  <templates uuid="c7940ec2-016c-450a-a6e8-ac10a5b2e994" extendedConfigurationObject="9adb21fb-c6cf-4633-980a-5791f089cec7">
+    <name>ПФ_MXL_СчетНаОплату</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+  </templates>
+</mdclass:DataProcessor>

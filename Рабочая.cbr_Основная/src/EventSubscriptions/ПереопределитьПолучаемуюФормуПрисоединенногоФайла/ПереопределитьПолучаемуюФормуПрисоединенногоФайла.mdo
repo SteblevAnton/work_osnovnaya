@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c9580cd3-d257-4e9e-b61c-1505a2c68344" extendedConfigurationObject="555ceb12-0509-45a9-bf20-a1fa96ed1a34">
+  <name>ПереопределитьПолучаемуюФормуПрисоединенногоФайла</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EventSubscriptionExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <source>Extended</source>
+  </extension>
+  <source>
+    <types>CatalogManager._центрЗадачаОВПрисоединенныеФайлы</types>
+    <types>CatalogManager.cbr_СертификатыСпециалистовПрисоединенныеФайлы</types>
+    <types>CatalogManager.cbr_Специалист1СПрисоединенныеФайлы</types>
+    <types>CatalogManager.cbr_СобеседованияСпециалистовПрисоединенныеФайлы</types>
+  </source>
+</mdclass:EventSubscription>

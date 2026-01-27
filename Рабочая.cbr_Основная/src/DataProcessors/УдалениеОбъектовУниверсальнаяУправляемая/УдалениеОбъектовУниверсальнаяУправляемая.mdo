@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cbfbf4c3-b833-4c96-9601-b10e4a1a4dfc">
+  <producedTypes>
+    <objectType typeId="c1886c4e-9c02-4c6b-9bef-0ed6dde9d752" valueTypeId="589530c0-a747-4b96-adf0-262049f6bcd6"/>
+    <managerType typeId="91dc42ba-e3d5-4206-98ee-8333dd7ca7b8" valueTypeId="3e244a8a-e8bc-477c-90d7-4bebffd557c6"/>
+  </producedTypes>
+  <name>УдалениеОбъектовУниверсальнаяУправляемая</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удаление объектов универсальная с отбором и иерархией</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.УдалениеОбъектовУниверсальнаяУправляемая.Form.ФормаУпр</defaultForm>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <attributes uuid="94eb2d08-7a86-4a4f-9923-5d5997b1419e">
+    <name>НачДата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нач дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="90b0e12a-0d18-4366-8c22-177e3c99acd6">
+    <name>КонДата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кон дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="000f92f0-5778-494e-9436-a6a5e897c41d">
+    <name>Компоновщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Компоновщик</value>
+    </synonym>
+    <type>
+      <types>DataCompositionSettingsComposer</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="8c4f4b53-53cd-468f-8c82-e1ed9634e456">
+    <name>ДляВсехОбъектов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Для всех объектов</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="8fd4a383-3496-4bdd-9bbb-492ed7452602">
+    <name>ВыполнятьВТранзакции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнять в транзакции</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="af5170ca-0fea-4a12-a1fc-42d12115f6df">
+    <name>ТолькоПомеченныеНаУдаление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Только помеченные на удаление</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="c786f73f-b577-4748-86e5-71044b28440a">
+    <name>ПроверкаСсылочности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверка ссылочности</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="95dd3ab2-d786-472a-862b-d0b013fc8eec">
+    <name>ДеревоРезультата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дерево результата</value>
+    </synonym>
+    <type>
+      <types>ValueTree</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="e2b1b12a-6f0a-496f-90aa-1083be98ff25">
+    <name>ПолностьюОчищатьРегистрыСведений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полностью очищать регистры сведений</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="70300559-7817-4522-9949-fca3e55e8061">
+    <name>КолУдаленных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кол удаленных</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="24741bc1-b34c-4566-9d36-dc54989a7254">
+    <name>ПривилегированныйРежимПриУдалении</name>
+    <synonym>
+      <key>ru</key>
+      <value>Привилегированный режим при удалении</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="32522207-b3da-4e5c-b7d3-c9fe3743fde1">
+    <name>УровеньПоискаСсылок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уровень поиска ссылок</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:StringValue">
+      <value>1</value>
+    </minValue>
+    <maxValue xsi:type="core:StringValue">
+      <value>9</value>
+    </maxValue>
+  </attributes>
+  <attributes uuid="33a24178-9646-4354-848d-9a43dc653e17">
+    <name>РекурсивныйПоискСсылок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рекурсивный поиск ссылок</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="ab0eafe4-860b-4204-8ae4-d57488445174">
+    <name>КолПервых</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кол первых</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4bc3f913-28ff-4aa8-b0ce-cfad51f30a07">
+    <name>ПрекращатьПроцессУдаления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прекращать процесс удаления</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2c2e33f1-4792-47ed-aac7-9ec7a7f3df27">
+    <name>ОтображатьСлужебнуюИнформацию</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отображать служебную информацию</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="159c2234-52eb-4ab7-a66a-653cdb512635">
+    <name>РазмерПорцииДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размер порции данных</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="885ffd07-f711-4aae-bbdb-3fee0831dd00">
+    <name>ФормаУпр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма упр</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="6f8c89f7-263c-476f-8fc5-41beda70d09c">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+</mdclass:DataProcessor>

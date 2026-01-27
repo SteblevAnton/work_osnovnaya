@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4e2048b8-b2a6-45b0-ba10-a766563ff8b0">
+  <name>cbr_ДвиженияПоЧасыКлиента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Движения по часы клиента</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.РеализацияТоваровУслуг</types>
+  </source>
+  <event>Posting</event>
+  <handler>CommonModule.cbr_ДвиженияДокументов.ОбработкаПроведенияДокументов_ЧасыКлиента</handler>
+</mdclass:EventSubscription>

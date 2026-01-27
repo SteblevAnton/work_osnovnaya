@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="787e6a6b-ccec-498e-a181-1df7d63c9eb4">
+  <name>cbr_ОбщиеМетоды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Центр:Общие методы</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

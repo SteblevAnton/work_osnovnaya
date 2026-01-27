@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="468aff52-1136-4a30-8e9f-d2328bdeeb8b" extendedConfigurationObject="f8edb086-653d-4796-bed5-7d4fdfaeab8b">
+  <producedTypes>
+    <objectType typeId="bef83fd5-d072-4ae2-91c2-c9c0272cee77" valueTypeId="f4f8da93-c349-40fc-a60d-201c13ea2f71"/>
+    <refType typeId="951cfbbf-7241-4dd9-be5d-7e32df4df01f" valueTypeId="8ba5407f-6491-4945-8449-720b311f33cf"/>
+    <selectionType typeId="208bb11d-111d-407c-b1a3-bf2659186d03" valueTypeId="055d5a78-0b55-45be-9f47-a4c11d1ea5ac"/>
+    <listType typeId="58576d24-616c-41c4-bd34-33e08aeadc0b" valueTypeId="dede5216-752b-424e-af5c-ff02fdfed30f"/>
+    <managerType typeId="d2dfeaf3-8cd6-4184-abfa-a7a8285b774f" valueTypeId="ca00df1d-844a-4694-872d-f0c1f26fe155"/>
+  </producedTypes>
+  <name>CRM_Телемаркетинг</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="db0028c5-8dc4-4cb2-8d3d-19d1af6c3a14" extendedConfigurationObject="69457702-4cb2-430f-aba4-0e4401b09acb">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:IntegrationService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a4442e4c-b233-41d7-accd-9b3f51d6bc15">
+  <producedTypes>
+    <managerType typeId="a52c3dc6-5ce1-466a-bf23-04fe81187068" valueTypeId="c58c8b0c-dd5c-4334-bdd1-9a67cb656c3c"/>
+  </producedTypes>
+  <name>cbr_Пользователи_Из_ЗУП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пользователи из ЗУПа</value>
+  </synonym>
+  <externalIntegrationServiceAddress>http://192.168.0.20:9090/applications/Otpusk-ZUP-dev</externalIntegrationServiceAddress>
+  <integrationServiceChannels uuid="4a772f40-9215-4455-8870-49b009b1f19b">
+    <producedTypes>
+      <managerType typeId="5866edc4-3207-4348-b059-57f377950a19" valueTypeId="c6c11984-e2d7-4396-ba76-be7adb16fae7"/>
+    </producedTypes>
+    <name>cbr_ОтпускЗУП_Основной_ОтпускаЗУП_Пользователи_Для_УТ</name>
+    <externalIntegrationServiceChannelName>cbr::ОтпускЗУП::Основной::ОтпускаЗУП.Пользователи_Для_УТ</externalIntegrationServiceChannelName>
+    <messageDirection>Receive</messageDirection>
+    <receiveMessageProcessing>cbr_ОтпускЗУП_Основной_ОтпускаЗУП_Пользователи_Для_УТОбработкаПолученияСообщения</receiveMessageProcessing>
+    <transactioned>true</transactioned>
+  </integrationServiceChannels>
+  <integrationServiceChannels uuid="a77c7c51-0ba5-4327-b597-32e4f37d53e3">
+    <producedTypes>
+      <managerType typeId="a15fb05f-a6c4-4546-bd15-0df0a61cc4c1" valueTypeId="f7198b57-aed9-498e-895d-6841357bbae1"/>
+    </producedTypes>
+    <name>cbr_ОтпускЗУП_Основной_ОтпускаЗУП_Результат_Из_УТ</name>
+    <externalIntegrationServiceChannelName>cbr::ОтпускЗУП::Основной::ОтпускаЗУП.Результат_Из_УТ</externalIntegrationServiceChannelName>
+    <transactioned>true</transactioned>
+  </integrationServiceChannels>
+</mdclass:IntegrationService>

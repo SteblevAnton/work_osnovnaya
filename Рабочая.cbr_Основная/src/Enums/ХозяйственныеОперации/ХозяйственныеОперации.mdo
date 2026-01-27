@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="92dd5ca3-a854-4a53-b3a5-4a9e165ee2b2" extendedConfigurationObject="351b0c5b-74c3-4aaa-a93b-7246b941f797">
+  <producedTypes>
+    <refType typeId="6bf81677-2ba9-406a-bd0a-1eac1fa25bff" valueTypeId="458b1cbc-2d88-4b35-94f5-becb8673a024"/>
+    <listType typeId="b6e205e7-7f5a-4a4b-b11c-af45da5f7423" valueTypeId="4ccd6785-cc09-46a1-9ed5-8d1c13203251"/>
+    <managerType typeId="3ed035ac-cc02-4477-8b29-77440f2924b9" valueTypeId="bc85c38d-7616-4035-85cd-d7b5640a2d6a"/>
+  </producedTypes>
+  <name>ХозяйственныеОперации</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="42b8ff45-cac7-4693-a607-d5bf40923530" extendedConfigurationObject="31929dfa-7279-421f-b4b9-582f5be1cdf7">
+    <name>ВозвратНеперечисленнойЗарплатыПоЗарплатномуПроекту</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="51e22917-a86b-4df7-8808-a747f0a11dda" extendedConfigurationObject="9ff12120-7050-4660-86f3-140446414c52">
+    <name>ПоступлениеОплатыПоПлатежнойКарте</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a0979e40-bedb-453b-adb6-75082abc424e" extendedConfigurationObject="a07305c5-0d5c-4195-8220-2eb29fa05ef5">
+    <name>ВнутренняяПередачаДенежныхСредств</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="ad08a210-68e4-426b-9d5e-4ef776d7e1fb" extendedConfigurationObject="4ac85485-9869-40c0-8401-4c0baf1156e8">
+    <name>ПрочееПоступлениеДенежныхСредств</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="b00828b6-aa9e-448a-8e37-5f7c4afb0052" extendedConfigurationObject="6e69e44b-cbbe-4982-8f26-1be872c32c8c">
+    <name>ПоступлениеДенежныхСредствИзДругойОрганизации</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="2b3f6335-a841-42e6-a93a-4ff0786d05af" extendedConfigurationObject="10db127e-a377-4878-8ead-955d0ff48e4d">
+    <name>ПоступлениеОплатыОтКлиента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="83d908fd-5815-44e6-8a92-47565aa26d83" extendedConfigurationObject="1c023e8f-1b5a-4b35-97d4-60fe80d01b9d">
+    <name>ПоступлениеДенежныхСредствСДругогоСчета</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="428a8f00-6e3a-46fa-bf1f-80dafdaf03b2" extendedConfigurationObject="a3a02f06-9e98-46a0-9f43-3b22273b464b">
+    <name>ПоступлениеДенежныхСредствИзКассыНаРасчетныйСчет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="708bd809-5073-4827-a848-6327e2e13a85" extendedConfigurationObject="b9fe55ec-e34e-456a-a063-8a1820ff6b8d">
+    <name>ПоступлениеДенежныхСредствПоКредитам</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8280dfbd-c228-41f4-8663-ebf6c6f9ffc3" extendedConfigurationObject="eeb1bb2f-e486-4bd8-ad41-e45f34286664">
+    <name>ПоступлениеДенежныхСредствПоДепозитам</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="b47a31e4-d5fd-41b0-b3fd-cd991c847dc9" extendedConfigurationObject="4cea7021-99a1-4ae8-b197-4a33688ff882">
+    <name>ПоступлениеДенежныхСредствПоЗаймамВыданным</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="668db0aa-2c51-4bd2-a488-a2a55c30b4eb" extendedConfigurationObject="29c2681f-21ab-4e2a-a0bf-2b3bee568c76">
+    <name>ПогашениеЗаймаСотрудником</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="7a3e5581-4415-44dd-b64d-15c942dc6df0" extendedConfigurationObject="da785c97-98fb-4ee6-8990-f175fe8496ef">
+    <name>КонвертацияВалюты</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="e6fb8e40-e96b-4c70-b2f7-aae30bb0b4bd" extendedConfigurationObject="6bce5d35-b51a-4b89-8539-2ac2eb87fa3d">
+    <name>ВозвратДенежныхСредствОтПоставщика</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="7a58077b-e554-46da-920d-7d3a328777a1" extendedConfigurationObject="d23d95eb-aa25-4f32-9010-be00be4d7215">
+    <name>ВозвратДенежныхСредствОтПодотчетника</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="c111cf11-fdef-4450-adc8-51047e58033c" extendedConfigurationObject="8adc8fdb-3180-4f55-b140-3b1c2a8a3a42">
+    <name>ВозвратДенежныхСредствОтДругойОрганизации</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="33e4ead8-dcd4-4698-a545-3dcddf3dcc35" extendedConfigurationObject="865f1a25-35d6-4509-98be-1c0be0897324">
+    <name>ВозвратДенежныхСредствОтАрендодателя</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="08ebdc1a-1e49-444f-b29c-e77eaffb0e40" extendedConfigurationObject="656e6b4e-13d8-48be-8733-4b07cd1c1011">
+    <name>ВозвратНеперечисленныхДС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="6c3e9a74-d06e-4c3e-8d95-cdb9d80cefef" extendedConfigurationObject="1818e828-c90c-4c57-aac0-0dbde13a4579">
+    <name>ВозвратНалогов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="3d8a3f81-397e-4c0a-a674-92ccad29a330" extendedConfigurationObject="dadac293-8e2e-4daa-ba9a-ab167dca3f46">
+    <name>ИнкассацияДенежныхСредствИзБанка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="dceb417c-bdbf-483a-b74a-68585038cf74" extendedConfigurationObject="1cf8111d-9689-46b5-b048-01942b9c91aa">
+    <name>ПоступлениеДенежныхСредствИзДругойКассы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a4ce8ce6-b452-4dd9-b960-8209acc7efbd" extendedConfigurationObject="f9500d19-47d4-45e9-b867-8546e73cc587">
+    <name>ПоступлениеДенежныхСредствИзКассыККМ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="17db1d37-f7a6-41f4-abb7-79bd62644e12" extendedConfigurationObject="39b63e72-b74f-41a5-8d5c-68908eab2196">
+    <name>ПоступлениеДенежныхСредствИзБанка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="756c90e0-482b-4499-b00d-6238cfcc86f0" extendedConfigurationObject="1923f574-7981-46df-b96d-b293c2f88d8c">
+    <name>ОплатаПоставщику</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="bfc34064-4135-4820-86be-f2f6c81f14c7" extendedConfigurationObject="95818758-8542-4405-8773-6b644d757e22">
+    <name>ВыдачаДенежныхСредствПодотчетнику</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8070a978-ba9e-467f-9a69-796b6815afc2" extendedConfigurationObject="1e18177a-fe02-4999-a369-fb008fe9fd42">
+    <name>ПеречислениеВБюджет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="98558bb4-a345-4a1f-9d35-bf068722dd69" extendedConfigurationObject="1879ad4f-47e1-438b-9738-f1429bc3c780">
+    <name>ПеречислениеТаможне</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="357a5c47-918a-480f-a195-d20ec1e2d62b" extendedConfigurationObject="692215c8-f484-4e22-b24f-430cd2009fae">
+    <name>ОплатаДенежныхСредствВДругуюОрганизацию</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="b50d02a7-5f0d-4261-a375-454391862123" extendedConfigurationObject="b4199927-65e9-4e54-90f9-456e4c68a93f">
+    <name>ВыплатаЗарплатыПоЗарплатномуПроекту</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="b62acbe6-4206-4ba0-ab32-9ef6949b6441" extendedConfigurationObject="6d079ef6-b405-487d-9ff8-d6cbe795713f">
+    <name>ВыплатаЗарплатыНаЛицевыеСчета</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="dcf3a3c9-6efd-4be7-9c57-546ddeb2a892" extendedConfigurationObject="15ce947b-5b8c-4087-b372-2f3f60dedd76">
+    <name>ОплатаАрендодателю</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="15d85d08-d171-456e-9aea-c56f77f39e5d" extendedConfigurationObject="f891b289-9e02-497b-bd51-ba552515b92e">
+    <name>ПеречислениеДенежныхСредствНаДругойСчет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="579dcc77-cf4a-471c-98ea-f3e063b1cd60" extendedConfigurationObject="b0cd3753-59f3-4880-83e3-aeb9c7301a80">
+    <name>СнятиеНаличныхДенежныхСредств</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8452733b-b553-4f3c-aaef-cdeffc1e6de8" extendedConfigurationObject="2d869152-e27f-4d56-a690-de6ac662ace2">
+    <name>ОплатаПоКредитам</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="999915b0-6d8b-4434-8bdc-c9acb7bafa89" extendedConfigurationObject="572c15b7-b781-43a9-91fb-eecc7ecffee8">
+    <name>ПеречислениеНаДепозиты</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="34e85999-d34d-46bc-9dcf-36ba3f276eda" extendedConfigurationObject="b5771beb-5568-450d-963a-bfe9090b7f8c">
+    <name>ВыдачаЗаймов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="cc4e4e58-c6a5-4498-b3e5-2f037815ab9f" extendedConfigurationObject="6915db6f-cc8d-4766-aca9-84cf48edcd58">
+    <name>ВыдачаЗаймаСотруднику</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a3ada806-e616-4dd2-a76c-e1ede1a4b85c" extendedConfigurationObject="693adf02-fccb-4cd9-a092-f9fa532b7983">
+    <name>ПрочаяВыдачаДенежныхСредств</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8c7ed8f3-37e4-4539-a321-7d3410101bde" extendedConfigurationObject="724dc975-c8d5-4eea-b4af-52c1b39555e5">
+    <name>ВозвратОплатыКлиенту</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="accea380-76ca-49a7-95b6-436acd798679" extendedConfigurationObject="51ad2381-0d1f-4a17-823e-32dfa2be2232">
+    <name>ВозвратДенежныхСредствВДругуюОрганизацию</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="2ac86474-be92-4733-8063-c181a6943d61" extendedConfigurationObject="aee89418-2c06-47ad-bf28-064f762e59aa">
+    <name>ВозвратОплатыНаПлатежнуюКарту</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="74d2471d-e53c-49e8-b5bb-127f820b1aad" extendedConfigurationObject="8880d304-daf7-4345-ad8d-c81bc5d994b7">
+    <name>РеализацияЧерезКомиссионера</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a76d701a-25dc-4d00-a98b-784e03bdc29d" extendedConfigurationObject="4dec627e-3939-4191-a213-0cea734fc86c">
+    <name>РеализацияКлиенту</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="7cd08003-cd1d-481a-8b50-abe18531034f" extendedConfigurationObject="f24e8e16-21ad-4eeb-a73d-06152c4d9a1e">
+    <name>РеализацияЧерезКомиссионераБезПереходаПраваСобственности</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="ed3e6209-2b3b-4db4-aa10-dfd1b7d911e7" extendedConfigurationObject="a606d3e5-4a59-4b2c-9d3d-5976f5c778cf">
+    <name>ПередачаНаКомиссию</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="38b34126-316d-42ee-a14d-3459931ba1b1" extendedConfigurationObject="3299776f-a304-476e-a0d9-a9132b128869">
+    <name>РеализацияКлиентуРеглУчет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="0d4a5725-cd3a-4bd8-9ad0-04df16c303fd" extendedConfigurationObject="0789d7c2-8020-4d52-a305-445f9faa9b76">
+    <name>РеализацияБезПереходаПраваСобственности</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="5e8cde1e-55f8-46f1-9d70-f08269c5f6be" extendedConfigurationObject="c2db50c6-a927-4ffc-95af-c11758cdaaf5">
+    <name>ПереходПраваСобственности</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

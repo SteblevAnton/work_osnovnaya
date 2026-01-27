@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eca1ad5e-7256-4104-99be-fe92ec2b7d15">
+  <producedTypes>
+    <objectType typeId="08a77817-54af-49fe-a2e1-5f7cdd497579" valueTypeId="0b66e5dc-eeac-42d5-a5c4-a3191906c77b"/>
+    <managerType typeId="97b704e7-eea6-4d40-9638-5a89a9be8670" valueTypeId="e598af83-b6c9-41ff-aafd-a2162237292e"/>
+  </producedTypes>
+  <name>cbr_АктивностьКоммерческогоОтдела</name>
+  <synonym>
+    <key>ru</key>
+    <value>Активность коммерческого отдела</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.cbr_АктивностьКоммерческогоОтдела.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.cbr_АктивностьКоммерческогоОтдела.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="08b86259-cff7-4b8f-9732-34e835d1b370">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="22a0e289-3642-4fed-a8a1-7dca7059e838">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="6d2dcca3-bc95-4ad3-a096-cb62c37ed32f">
+    <name>ИсходящаяАктивность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходящая активность</value>
+    </synonym>
+  </templates>
+  <templates uuid="3c4c95c7-ac39-4935-af28-1a95c0709306">
+    <name>ОбщаяАктивность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Общая активность</value>
+    </synonym>
+  </templates>
+  <templates uuid="7b78c849-737e-4e86-8891-6cbd1998ebda">
+    <name>ЛидыСХолодки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лиды с холодки</value>
+    </synonym>
+  </templates>
+  <templates uuid="1e71911c-9e7c-4df1-a708-da602cdeb379">
+    <name>ЛидыВсего</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лиды всего</value>
+    </synonym>
+  </templates>
+  <templates uuid="60d9845c-de5c-4188-a468-be1da33542c2">
+    <name>СуммаОплат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма оплат</value>
+    </synonym>
+  </templates>
+  <templates uuid="af848e0a-62b0-4eb3-9378-9e1e25338ff6">
+    <name>СобеседованияСпециалистов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Собеседования специалистов</value>
+    </synonym>
+  </templates>
+  <templates uuid="9ab2ea10-edc6-43ad-8f31-ddc46851bd4d">
+    <name>ЗаявкиНаПроект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявки на проект</value>
+    </synonym>
+  </templates>
+  <templates uuid="be96071a-86b1-42cc-b1a2-e1cf42a16105">
+    <name>Выходы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выходы</value>
+    </synonym>
+  </templates>
+  <templates uuid="4314e0f0-a70f-4700-aaa7-761ab0fb4586">
+    <name>ПроведенныеКонференции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проведенные конференции</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

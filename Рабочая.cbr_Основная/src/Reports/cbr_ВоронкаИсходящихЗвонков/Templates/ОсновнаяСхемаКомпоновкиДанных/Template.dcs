@@ -1,0 +1,906 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>МаркетинговоеМероприятие</dataPath>
+			<field>МаркетинговоеМероприятие</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВсегоЛПР</dataPath>
+			<field>ВсегоЛПР</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего ЛПР</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Дата</dataPath>
+			<field>Дата</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Телемаркетинг</dataPath>
+			<field>Телемаркетинг</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Телемаркетинг</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Менеджер</dataPath>
+			<field>Менеджер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Менеджер</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВсегоВстреч</dataPath>
+			<field>ВсегоВстреч</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего встреч</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Содержание</dataPath>
+			<field>Содержание</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Содержание</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВсегоЗвонков</dataPath>
+			<field>ВсегоЗвонков</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего звонков</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Показатель</dataPath>
+			<field>Показатель</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Партнер</dataPath>
+			<field>Партнер</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Подразделение</dataPath>
+			<field>Подразделение</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Пользователь</dataPath>
+			<field>Пользователь</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаПродаж</dataPath>
+			<field>СуммаПродаж</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма продаж</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Продаж</dataPath>
+			<field>Продаж</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продаж</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаОтказов</dataPath>
+			<field>СуммаОтказов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма отказов</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Отказов</dataPath>
+			<field>Отказов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отказов</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Интерес</dataPath>
+			<field>Интерес</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Интерес</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаПотенциал</dataPath>
+			<field>СуммаПотенциал</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма потенциал</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВсегоКроссАудитов</dataPath>
+			<field>ВсегоКроссАудитов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего кросс аудитов</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЛПРСМобильным</dataPath>
+			<field>ЛПРСМобильным</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ЛПР с мобильным</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтправленоСМС</dataPath>
+			<field>ОтправленоСМС</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправлено СМС</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидПлана</dataPath>
+			<field>ВидПлана</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	Пользователи.Ссылка КАК Менеджер
+ПОМЕСТИТЬ вр_Менеджеры
+ИЗ
+	Справочник.Пользователи КАК Пользователи
+ГДЕ
+	Пользователи.Подразделение В ИЕРАРХИИ(&amp;Подразделение)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	вр_Менеджеры.Менеджер КАК Менеджер,
+	CRM_ТелемаркетингУчастники.Ссылка КАК Телемаркетинг,
+	ВЫБОР
+		КОГДА CRM_ТелемаркетингУчастники.Партнер ЕСТЬ NULL
+				ИЛИ CRM_ТелемаркетингУчастники.Партнер = ЗНАЧЕНИЕ(Справочник.Партнеры.ПустаяСсылка)
+				ИЛИ CRM_ТелемаркетингУчастники.Партнер = ЗНАЧЕНИЕ(Справочник.CRM_ПотенциальныеКлиенты.ПустаяСсылка)
+			ТОГДА CRM_ТелемаркетингУчастники.ПартнерСтрокой
+		ИНАЧЕ CRM_ТелемаркетингУчастники.Партнер
+	КОНЕЦ КАК Содержание,
+	CRM_ТелемаркетингУчастники._центрЛПР КАК ЛПР,
+	CRM_ТелемаркетингУчастники.Интерес КАК ВсегоИнтересов,
+	CRM_ТелемаркетингУчастники.Ссылка.МаркетинговоеМероприятие КАК МаркетинговоеМероприятие,
+	ВЫБОР
+		КОГДА CRM_ТелемаркетингУчастники.Телефон ПОДОБНО "+7 (9%"
+				И CRM_ТелемаркетингУчастники._центрЛПР
+			ТОГДА 1
+		ИНАЧЕ 0
+	КОНЕЦ КАК ЛПРСМобильным,
+	0 КАК ОтправленоСМС
+ПОМЕСТИТЬ ВТ_Звонки
+ИЗ
+	Документ.CRM_Телемаркетинг.Участники КАК CRM_ТелемаркетингУчастники
+		ЛЕВОЕ СОЕДИНЕНИЕ вр_Менеджеры КАК вр_Менеджеры
+		ПО (вр_Менеджеры.Менеджер = CRM_ТелемаркетингУчастники.Ссылка.Ответственный)
+ГДЕ
+	CRM_ТелемаркетингУчастники.Ссылка.ПометкаУдаления = ЛОЖЬ
+	И CRM_ТелемаркетингУчастники.Ссылка.Ответственный В
+			(ВЫБРАТЬ
+				вр_Менеджеры.Менеджер
+			ИЗ
+				вр_Менеджеры КАК вр_Менеджеры)
+	И CRM_ТелемаркетингУчастники.Ссылка.Дата МЕЖДУ &amp;НачалоПериода И &amp;КонецПериода
+	И CRM_ТелемаркетингУчастники.Обработан = ИСТИНА
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	МИНИМУМ(CRM_Взаимодействие.Ссылка) КАК Встреча,
+	ВЫРАЗИТЬ(CRM_Взаимодействие.ДокументОснование КАК Документ.CRM_Интерес) КАК Интерес,
+	МИНИМУМ(CRM_Взаимодействие.Дата) КАК Дата
+ПОМЕСТИТЬ ВТ_Встречи
+ИЗ
+	Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+ГДЕ
+	CRM_Взаимодействие.ВидВзаимодействия = ЗНАЧЕНИЕ(Справочник.CRM_ВидыВзаимодействий.Встреча)
+	И CRM_Взаимодействие.СтатусВзаимодействия.Наименование = "Завершено"
+	И CRM_Взаимодействие.Дата &gt;= &amp;НачалоПериода
+	И CRM_Взаимодействие.Дата &lt;= &amp;КонецПериода
+
+СГРУППИРОВАТЬ ПО
+	ВЫРАЗИТЬ(CRM_Взаимодействие.ДокументОснование КАК Документ.CRM_Интерес)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	МИНИМУМ(CRM_Взаимодействие.Ссылка) КАК КроссАудит,
+	ВЫРАЗИТЬ(CRM_Взаимодействие.ДокументОснование КАК Документ.CRM_Интерес) КАК Интерес,
+	МИНИМУМ(CRM_Взаимодействие.Дата) КАК Дата
+ПОМЕСТИТЬ ВТ_КроссАудиты
+ИЗ
+	Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+ГДЕ
+	CRM_Взаимодействие.ВидВзаимодействия.Наименование = "Кросс-аудит"
+	И CRM_Взаимодействие.СтатусВзаимодействия.Наименование = "Завершено"
+	И CRM_Взаимодействие.Дата &gt;= &amp;НачалоПериода
+	И CRM_Взаимодействие.Дата &lt;= &amp;КонецПериода
+
+СГРУППИРОВАТЬ ПО
+	ВЫРАЗИТЬ(CRM_Взаимодействие.ДокументОснование КАК Документ.CRM_Интерес)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	_центрРезультатыПоказателейОбороты.ЗначениеПоказателяОборот КАК ЗначениеПоказателяОборот,
+	_центрРезультатыПоказателейОбороты.Интерес КАК Интерес
+ПОМЕСТИТЬ ВТ_Оплаты
+ИЗ
+	РегистрНакопления._центрРезультатыПоказателей.Обороты({(&amp;НачалоПериода)}, {(ДАТАВРЕМЯ(1, 1, 1)) КАК Поле2}, , Показатель = ЗНАЧЕНИЕ(Справочник._центрПоказатели.ПланПродаж)) КАК _центрРезультатыПоказателейОбороты
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Звонки.Менеджер КАК Менеджер,
+	ВТ_Звонки.Телемаркетинг КАК Телемаркетинг,
+	ВТ_Звонки.Содержание КАК Содержание,
+	СУММА(1) КАК ВсегоЗвонков,
+	СУММА(ВЫБОР
+			КОГДА ВТ_Звонки.ЛПР
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) КАК ВсегоЛПР,
+	ВТ_Звонки.ВсегоИнтересов КАК Интерес,
+	ВТ_Встречи.Встреча КАК ВсегоВстреч,
+	ВТ_Звонки.МаркетинговоеМероприятие КАК МаркетинговоеМероприятие,
+	ВТ_Встречи.Дата КАК Дата,
+	СУММА(ВЫБОР
+			КОГДА ВТ_Оплаты.ЗначениеПоказателяОборот ЕСТЬ NULL
+				ТОГДА 0
+			ИНАЧЕ 1
+		КОНЕЦ) КАК Продаж,
+	СУММА(ЕСТЬNULL(ВТ_Оплаты.ЗначениеПоказателяОборот, 0)) КАК СуммаПродаж,
+	СУММА(ВЫБОР
+			КОГДА ВТ_Звонки.ВсегоИнтересов.СостояниеИнтереса.Наименование = "Интерес потерян"
+				ТОГДА 1
+			ИНАЧЕ 0
+		КОНЕЦ) КАК Отказов,
+	СУММА(ВЫБОР
+			КОГДА ВТ_Звонки.ВсегоИнтересов.СостояниеИнтереса.Наименование = "Интерес потерян"
+				ТОГДА ВТ_Звонки.ВсегоИнтересов.ОжидаемаяВыручка
+			ИНАЧЕ 0
+		КОНЕЦ) КАК СуммаОтказов,
+	СУММА(ВТ_Звонки.ВсегоИнтересов.ОжидаемаяВыручка) КАК СуммаПотенциал,
+	ВТ_КроссАудиты.КроссАудит КАК ВсегоКроссАудитов,
+	ВТ_Звонки.ЛПРСМобильным КАК ЛПРСМобильным,
+	ВТ_Звонки.ОтправленоСМС КАК ОтправленоСМС
+ИЗ
+	ВТ_Звонки КАК ВТ_Звонки
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Оплаты КАК ВТ_Оплаты
+		ПО ВТ_Звонки.ВсегоИнтересов = ВТ_Оплаты.Интерес
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Встречи КАК ВТ_Встречи
+		ПО ВТ_Звонки.ВсегоИнтересов = ВТ_Встречи.Интерес
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_КроссАудиты КАК ВТ_КроссАудиты
+		ПО ВТ_Звонки.ВсегоИнтересов = ВТ_КроссАудиты.Интерес
+
+СГРУППИРОВАТЬ ПО
+	ВТ_Встречи.Встреча,
+	ВТ_Встречи.Дата,
+	ВТ_Звонки.Менеджер,
+	ВТ_Звонки.Телемаркетинг,
+	ВТ_Звонки.Содержание,
+	ВТ_Звонки.ВсегоИнтересов,
+	ВТ_Звонки.МаркетинговоеМероприятие,
+	ВТ_КроссАудиты.КроссАудит,
+	ВТ_Звонки.ЛПРСМобильным,
+	ВТ_Звонки.ОтправленоСМС
+
+УПОРЯДОЧИТЬ ПО
+	Дата,
+	Интерес УБЫВ,
+	ВсегоВстреч</query>
+	</dataSet>
+	<calculatedField>
+		<dataPath>ПроцентПродаж</dataPath>
+		<expression/>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>%</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ЧДЦ=2</v8:content>
+					</v8:item>
+				</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ПроцентОтказов</dataPath>
+		<expression/>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>%</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ЧДЦ=2</v8:content>
+					</v8:item>
+				</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ПроцентВстреч</dataPath>
+		<expression/>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>%</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ЧДЦ=2</v8:content>
+					</v8:item>
+				</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ПроцентЛПР</dataPath>
+		<expression/>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>%</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ЧДЦ=2</v8:content>
+					</v8:item>
+				</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ПроцентИнтересов</dataPath>
+		<expression/>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>%</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ЧДЦ=2</v8:content>
+					</v8:item>
+				</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ПроцентКроссАудитов</dataPath>
+		<expression/>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>%</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="v8:LocalStringType">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>ЧДЦ=2</v8:content>
+					</v8:item>
+				</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<totalField>
+		<dataPath>ПроцентПродаж</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(Продаж)","Менеджер") / ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер") * 100 конец</expression>
+		<group>Менеджер</group>
+		<group>ОбщийИтог</group>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентВстреч</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(выбор когда ВсегоВстреч есть null тогда 0 иначе 1 конец))","Менеджер") / ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер") * 100 конец</expression>
+		<group>Менеджер</group>
+		<group>ОбщийИтог</group>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентИнтересов</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(ВсегоЗвонков)","Менеджер")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер") / ВычислитьВыражение("Сумма(ВсегоЗвонков)","Менеджер") * 100 конец</expression>
+		<group>Менеджер</group>
+		<group>ОбщийИтог</group>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентЛПР</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(ВсегоЗвонков)","Менеджер")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(ВсегоЛПР)","Менеджер") / ВычислитьВыражение("Сумма(ВсегоЗвонков)","Менеджер") * 100 конец</expression>
+		<group>Менеджер</group>
+		<group>ОбщийИтог</group>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентОтказов</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(Отказов)","Менеджер") / ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер") * 100 конец</expression>
+		<group>Менеджер</group>
+		<group>ОбщийИтог</group>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентИнтересов</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(ВсегоЗвонков)","Телемаркетинг")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Телемаркетинг") / ВычислитьВыражение("Сумма(ВсегоЗвонков)","Телемаркетинг") * 100 конец</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентЛПР</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(ВсегоЗвонков)","Телемаркетинг")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(ВсегоЛПР)","Телемаркетинг") / ВычислитьВыражение("Сумма(ВсегоЗвонков)","Телемаркетинг") * 100 конец</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентОтказов</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Телемаркетинг")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(Отказов)","Телемаркетинг") / ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Телемаркетинг") * 100 конец</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентПродаж</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Телемаркетинг")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(Продаж)","Телемаркетинг") / ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Телемаркетинг") * 100 конец</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентВстреч</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Телемаркетинг")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(выбор когда ВсегоВстреч есть null тогда 0 иначе 1 конец))","Телемаркетинг") / ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Телемаркетинг") * 100 конец</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПроцентКроссАудитов</dataPath>
+		<expression>Выбор когда  ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер")  = 0 Тогда 0 иначе ВычислитьВыражение("Сумма(выбор когда ВсегоКроссАудитов есть null тогда 0 иначе 1 конец))","Менеджер") / ВычислитьВыражение("Сумма(выбор когда Интерес = значение(документ.crm_интерес.пустаяссылка) тогда 0 иначе 1 конец))","Менеджер") * 100 конец</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ВсегоЗвонков</dataPath>
+		<expression>Сумма(ВсегоЗвонков)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ВсегоВстреч</dataPath>
+		<expression>Количество(ВсегоВстреч)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ВсегоКроссАудитов</dataPath>
+		<expression>Количество(ВсегоКроссАудитов)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ВсегоЛПР</dataPath>
+		<expression>Сумма(ВсегоЛПР)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ОтправленоСМС</dataPath>
+		<expression>Сумма(ОтправленоСМС)</expression>
+	</totalField>
+	<parameter>
+		<name>НачалоПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;ПериодОтчета.ДатаНачала</expression>
+	</parameter>
+	<parameter>
+		<name>КонецПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;ПериодОтчета.ДатаОкончания</expression>
+	</parameter>
+	<parameter>
+		<name>Подразделение</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Подразделение</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:TypeId>92fb25e9-5b34-4411-b876-cd83fa55a6e0</v8:TypeId>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+		<inputParameters>
+			<dcscor:item>
+				<dcscor:parameter>БыстрыйВыбор</dcscor:parameter>
+				<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+			</dcscor:item>
+		</inputParameters>
+	</parameter>
+	<parameter>
+		<name>ПериодОтчета</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период отчета</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+		<inputParameters>
+			<dcscor:item>
+				<dcscor:parameter>БыстрыйВыбор</dcscor:parameter>
+				<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+			</dcscor:item>
+		</inputParameters>
+		<denyIncompleteValues>true</denyIncompleteValues>
+	</parameter>
+	<parameter>
+		<name>Поле2</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Поле2</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Центр:Воронка исходящих звонков (бета)</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Менеджер</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Телемаркетинг</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Содержание</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВсегоЗвонков</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЛПР</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВсегоЛПР</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПроцентЛПР</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ЛПРСМобильным</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОтправленоСМС</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Интересы</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Интерес</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СуммаПотенциал</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПроцентИнтересов</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кросс-аудиты</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВсегоКроссАудитов</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПроцентКроссАудитов</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Встречи</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВсегоВстреч</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПроцентВстреч</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Продаж</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Продаж</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СуммаПродаж</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПроцентПродаж</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отказов</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Отказов</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СуммаОтказов</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПроцентОтказов</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:left xsi:type="dcscor:Field">МаркетинговоеМероприятие</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>7186f17a-29b3-4629-9f23-34793d956fdb</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:left xsi:type="dcscor:Field">Менеджер.Наименование</dcsset:left>
+					<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+					<dcsset:right xsi:type="xs:string">Леонтьев Роман Александрович</dcsset:right>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Подразделение</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>cc02e435-5ae8-4795-a79c-04c963686e38</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ПериодОтчета</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</dcscor:value>
+					<dcsset:userSettingID>c83cca80-574c-40d6-917f-82e651b50805</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Продаж</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>ПроцентПродаж</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>СуммаПродаж</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter/>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#339966</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Отказов</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>ПроцентОтказов</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>СуммаОтказов</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter/>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Арктика</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Центр:Воронка исходящих звонков (бета)</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Менеджер</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Телемаркетинг</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

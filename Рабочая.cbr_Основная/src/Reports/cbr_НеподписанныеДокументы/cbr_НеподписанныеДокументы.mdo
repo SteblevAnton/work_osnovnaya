@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="50dc3323-764e-4a49-bfcc-9101b4833fac">
+  <producedTypes>
+    <objectType typeId="66d40759-bae7-48e7-a481-e39a6017bdb1" valueTypeId="ffb04ff6-805e-4d2c-a7b9-1eb3520c7c2e"/>
+    <managerType typeId="3b7caeb1-223c-4e55-8b08-ca0b07391bb9" valueTypeId="c4fa74c0-f89c-4a3b-9b99-02cc14ad72f9"/>
+  </producedTypes>
+  <name>cbr_НеподписанныеДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Неподписанные документы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_НеподписанныеДокументы.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="e29ecacf-4997-46e9-a854-ba7763c216e3">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

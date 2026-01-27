@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b60bca2b-4876-4ebf-b172-268bb736311c">
+  <producedTypes>
+    <objectType typeId="a1aaf9a9-f93a-4ff5-9ecf-cc59679d229a" valueTypeId="f7712ed2-70f9-4df8-b830-e57990b0d7b0"/>
+    <managerType typeId="438e5869-c6dc-4611-b5dd-c18545c3521a" valueTypeId="296325fe-7984-4159-99e5-40c4a258704b"/>
+  </producedTypes>
+  <name>cbr_ВоронкаИсходящихЗвонков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Воронка исходящих звонков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_ВоронкаИсходящихЗвонков.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="129c7017-247b-4eeb-ad15-bc22ec1fc935">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

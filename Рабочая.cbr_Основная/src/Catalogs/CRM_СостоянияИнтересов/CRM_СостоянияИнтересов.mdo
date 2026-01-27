@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="cd7c44f1-e643-4c05-ab7f-411d32dacb1d" extendedConfigurationObject="75c76383-5993-49f0-abd8-72d2ffced449">
+  <producedTypes>
+    <objectType typeId="d205aa91-79ad-4a3f-ae68-35b7c9bbb9b1" valueTypeId="f9cc3acd-7b5d-4db6-9f56-a3e39259d0de"/>
+    <refType typeId="f9cda155-6bda-4e63-b702-8d1bff910f01" valueTypeId="f2cd5b44-fb30-4241-8746-2ea223cce493"/>
+    <selectionType typeId="609acbfe-e83b-4367-833f-cc0ac6680437" valueTypeId="581ca512-7b02-4408-81de-f5a7294c33fe"/>
+    <listType typeId="9905af6c-6c21-4213-a6e8-5b2af1595a79" valueTypeId="416c2cb1-bd73-4a94-b158-85fbeb177b1b"/>
+    <managerType typeId="3a25f308-4e00-48b4-bfcb-0f9bf9d4fe6b" valueTypeId="014a789b-7609-41dd-8cf1-c7b8664894ac"/>
+  </producedTypes>
+  <name>CRM_СостоянияИнтересов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bd8cb5e6-f264-425c-8f04-3311c4213f9d" extendedConfigurationObject="ca109314-eb41-40fb-aabb-1f679299fcd3">
+  <name>cbr_КоммерческийОтдел</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+    <commandInterface>Extended</commandInterface>
+  </extension>
+  <content>DataProcessor.cbr_АРМ_Реализации</content>
+  <subsystems>центрДокументыПродажи</subsystems>
+</mdclass:Subsystem>

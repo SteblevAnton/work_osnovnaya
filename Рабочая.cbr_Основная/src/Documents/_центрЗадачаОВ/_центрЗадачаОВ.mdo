@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8e1683a2-4309-449d-8a46-2e65c7b0a83a" extendedConfigurationObject="6f98b222-2513-4dd2-9246-8ac24187dd6b">
+  <producedTypes>
+    <objectType typeId="b510260a-e723-4734-a4f3-9b20e10eb9f9" valueTypeId="700d2615-64ec-4d80-b16f-90cb33f4f266"/>
+    <refType typeId="e59966c6-4091-46d2-a25e-9259d4e203c0" valueTypeId="0faf73fc-d1ff-40c2-a475-10fd23957ba6"/>
+    <selectionType typeId="c25d55bd-dadf-4788-b450-021a7d4f5ca9" valueTypeId="77da5c8c-1f4f-43ee-a416-3a7d1331d718"/>
+    <listType typeId="6fcdb947-0bc8-460e-a31d-b94e6930f515" valueTypeId="9b551769-552d-4b30-8170-20621f042997"/>
+    <managerType typeId="db5ad346-cc1e-4eb9-a251-d555e0334284" valueTypeId="0df617da-f949-4f97-a4a8-3ca941c0c6cd"/>
+  </producedTypes>
+  <name>_центрЗадачаОВ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f2cb3fb3-d51c-4012-8f2c-e69102efb455">
+  <producedTypes>
+    <objectType typeId="7a78cd5d-a86a-4bb3-928b-ceeab5253f66" valueTypeId="521d7bfb-d7a3-41b4-a4dd-f82e5cdbb709"/>
+    <managerType typeId="8fdc365b-9a19-46f6-bbed-36aff92895f8" valueTypeId="42b0a9a8-d455-4ea9-8f88-4473453d71ca"/>
+  </producedTypes>
+  <name>cbr_ВедомостьПоЧасамКлиентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ведомость по часам клиентов</value>
+  </synonym>
+  <comment>Выводятся обороты и остатки по Часом у Клиентов</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_ВедомостьПоЧасамКлиентов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="eb5b2285-dfb8-45d6-aac2-847677d981d6">
+    <name>ФормаОтчетаПоПартнеру</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета по партнеру</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="9dbbd9b8-49f1-4c77-bbe7-abc9804d2929">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <commands uuid="1d8dcac8-f886-459f-9859-4b0549275842">
+    <name>ВывестиПоПартнеру</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ведомость по часам</value>
+    </synonym>
+    <group>FormNavigationPanelGoTo</group>
+    <commandParameterType>
+      <types>CatalogRef.Партнеры</types>
+    </commandParameterType>
+    <representation>PictureAndText</representation>
+  </commands>
+</mdclass:Report>

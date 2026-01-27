@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0f86f060-f15a-4976-9a8d-47cf36118623" extendedConfigurationObject="8502b653-32a8-4d01-a12e-5fe4cede91ef">
+  <producedTypes>
+    <objectType typeId="1cfbb7ff-87f1-4e5a-9123-2ac5cb41f96d" valueTypeId="8377128f-54f4-45fc-b8da-ad827ef2cc6f"/>
+    <refType typeId="9fa14c92-e4fa-4df9-8957-13bbf49871b2" valueTypeId="0160f603-118b-409a-9cdc-414e85ddad02"/>
+    <selectionType typeId="00ce0538-3578-46df-a572-4c8b362546ea" valueTypeId="f21f3ebd-1225-460a-9406-41530138b2c8"/>
+    <listType typeId="ac629683-eecf-45f1-8ab3-3d0d407de5d6" valueTypeId="1990e008-109d-4921-bd13-7eb7794b273c"/>
+    <managerType typeId="2862e1da-c2d2-48ce-bad7-2caa123c1d23" valueTypeId="75fa5789-fb53-4a9e-a5fa-312755d5f07e"/>
+  </producedTypes>
+  <name>СписаниеБезналичныхДенежныхСредств</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <registerRecords>AccumulationRegister._центрРезультатыПоказателей</registerRecords>
+  <forms uuid="abc27892-789c-4e75-a1b9-29e51df0a485" extendedConfigurationObject="1e2c2a60-233d-4a87-8df4-fe8b0de195a6">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

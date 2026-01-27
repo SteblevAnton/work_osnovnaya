@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6d8b0dc8-c216-4e38-878b-545b2aabf4ca" extendedConfigurationObject="fe56be15-4ba4-429c-8eb6-27f08d73e0d4">
+  <producedTypes>
+    <refType typeId="dc9caf60-8e19-434a-b6ad-c8132d3817e9" valueTypeId="81a1210c-3f47-48f8-a053-7bbcbb15ca53"/>
+    <listType typeId="fc17ecbc-5c17-43b9-9d22-20a02d9014e5" valueTypeId="89e7b600-0a43-41bf-9741-89a4d52f8c7f"/>
+    <managerType typeId="f9716f44-f283-453f-97fa-3d3f75cc7d84" valueTypeId="14969e4b-64e4-4433-a798-738050c8be2c"/>
+  </producedTypes>
+  <name>CRM_ВходящееИсходящееСобытие</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="9a2320c4-b6f0-4e14-b3e6-041d2ff5fee4" extendedConfigurationObject="6b76ead7-eb6d-4dfc-976c-421a3319176b">
+    <name>Исходящее</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

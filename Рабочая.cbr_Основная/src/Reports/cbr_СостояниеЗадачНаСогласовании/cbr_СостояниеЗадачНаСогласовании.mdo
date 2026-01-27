@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3e319d94-f18c-41a6-88dc-f421e48162c6">
+  <producedTypes>
+    <objectType typeId="aceaacaa-b4e0-4206-8dee-e56130b9adfb" valueTypeId="bf028573-1130-4fd4-bb0c-17fddb13cbe7"/>
+    <managerType typeId="0ea8ad5e-edb8-4a1f-b303-c56c9c14efd6" valueTypeId="4c55bbb5-fee3-4817-a584-79d03becfc71"/>
+  </producedTypes>
+  <name>cbr_СостояниеЗадачНаСогласовании</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояние задач на согласовании</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.cbr_СостояниеЗадачНаСогласовании.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.cbr_СостояниеЗадачНаСогласовании.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="d403718a-583e-43c8-bd58-111d998cf90c">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="ccd3572c-be46-42c7-bb11-3d2bac4834b1">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d0907087-8df5-4880-a305-93149b476be5">
+  <producedTypes>
+    <objectType typeId="9805b0ce-2e26-47fb-824f-0bf8981c1b1b" valueTypeId="f20b78a6-3422-4263-a39d-6a4e6acb5be0"/>
+    <managerType typeId="386d128d-ef6c-4168-90f1-322dcff4bb59" valueTypeId="114a0f65-2873-4b31-a8e3-cba54895c963"/>
+  </producedTypes>
+  <name>cbr_ИТС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по ИТС</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_ИТС.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="da21b22f-6f44-49ac-b013-638a439ea4fe">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

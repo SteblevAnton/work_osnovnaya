@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0e932223-d715-4b1d-890c-6797f186c07c" extendedConfigurationObject="1a9177fe-6699-42b3-9588-eed9c6008c2d">
+  <producedTypes>
+    <containerType typeId="8bc0a5bd-5aec-40c9-b4a4-f58fdcc0c391" valueTypeId="f932b485-c4f7-461d-826f-c3fd6c1fb099"/>
+  </producedTypes>
+  <name>ВладелецПрисоединенныхФайловОбъект</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DefinedTypeExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension>
+      <types>
+        <state>Extended</state>
+        <type>CatalogObject.cbr_Специалист1С</type>
+      </types>
+      <types>
+        <state>Extended</state>
+        <type>DocumentObject.cbr_СобеседованияСпециалистов</type>
+      </types>
+      <types>
+        <state>Extended</state>
+        <type>CatalogObject.cbr_СертификатыСпециалистов</type>
+      </types>
+      <types>
+        <state>Extended</state>
+        <type>DocumentObject._центрЗадачаОВ</type>
+      </types>
+    </typeExtension>
+  </extension>
+</mdclass:DefinedType>

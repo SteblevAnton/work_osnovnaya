@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Партнер</dataPath>
+			<field>Партнер</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Последнее</dataPath>
+			<field>Последнее</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Взаимодействие</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Плановое</dataPath>
+			<field>Плановое</field>
+			<presentationExpression>выбор когда Плановое есть null тогда "Отсутствует" иначе Строка(Плановое.ВидВзаимодействия)+"; "+Строка(Плановое.ПлановаяДата) конец</presentationExpression>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВДнях</dataPath>
+			<field>ВДнях</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В днях</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Договор</dataPath>
+			<field>Договор</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Договор</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Менеджер</dataPath>
+			<field>Менеджер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Менеджер</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПлановаяДата</dataPath>
+			<field>ПлановаяДата</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	_центрИТССопровождениеКлиентовСрезПоследних.Партнер КАК Партнер,
+	_центрИТССопровождениеКлиентовСрезПоследних.УровеньДоговора КАК УровеньДоговора,
+	_центрИТССопровождениеКлиентовСрезПоследних.ОтветственныйМенеджерПоИТС КАК ОтветственныйМенеджерПоИТС
+ПОМЕСТИТЬ ВТ_ДействующиеДоговоры
+ИЗ
+	РегистрСведений._центрИТССопровождениеКлиентов.СрезПоследних КАК _центрИТССопровождениеКлиентовСрезПоследних
+ГДЕ
+	_центрИТССопровождениеКлиентовСрезПоследних.ДоговорИТСНачало &lt;= &amp;Период
+	И _центрИТССопровождениеКлиентовСрезПоследних.ДоговорИТСОкончание &gt;= &amp;Период
+	И _центрИТССопровождениеКлиентовСрезПоследних.НеСНами = ЛОЖЬ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ДействующиеДоговоры.Партнер КАК Партнер,
+	ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС КАК ОтветственныйМенеджерПоИТС,
+	ВТ_ДействующиеДоговоры.УровеньДоговора КАК УровеньДоговора,
+	МАКСИМУМ(CRM_Взаимодействие.ДатаЗавершенияВзаимодействия) КАК Дата
+ПОМЕСТИТЬ ВТ_Последние
+ИЗ
+	ВТ_ДействующиеДоговоры КАК ВТ_ДействующиеДоговоры
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+		ПО ВТ_ДействующиеДоговоры.Партнер = CRM_Взаимодействие.Партнер
+			И ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС = CRM_Взаимодействие.Автор
+ГДЕ
+	CRM_Взаимодействие.СтатусВзаимодействия = &amp;СтатусВзаимодействия
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ДействующиеДоговоры.Партнер,
+	ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС,
+	ВТ_ДействующиеДоговоры.УровеньДоговора
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВТ_ДействующиеДоговоры.Партнер,
+	ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС,
+	ВТ_ДействующиеДоговоры.УровеньДоговора,
+	МАКСИМУМ(CRM_ТелемаркетингУчастники.Ссылка.Дата)
+ИЗ
+	ВТ_ДействующиеДоговоры КАК ВТ_ДействующиеДоговоры
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.CRM_Телемаркетинг.Участники КАК CRM_ТелемаркетингУчастники
+		ПО ВТ_ДействующиеДоговоры.Партнер = CRM_ТелемаркетингУчастники.Партнер
+			И ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС = CRM_ТелемаркетингУчастники.Ссылка.Автор
+ГДЕ
+	CRM_ТелемаркетингУчастники.Обработан = ИСТИНА
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ДействующиеДоговоры.Партнер,
+	ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС,
+	ВТ_ДействующиеДоговоры.УровеньДоговора
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Последние.Партнер КАК Партнер,
+	ВТ_Последние.ОтветственныйМенеджерПоИТС КАК ОтветственныйМенеджерПоИТС,
+	ВТ_Последние.УровеньДоговора КАК УровеньДоговора,
+	МАКСИМУМ(ВТ_Последние.Дата) КАК Дата
+ПОМЕСТИТЬ ВТ_ПоследниеДаты
+ИЗ
+	ВТ_Последние КАК ВТ_Последние
+
+СГРУППИРОВАТЬ ПО
+	ВТ_Последние.Партнер,
+	ВТ_Последние.ОтветственныйМенеджерПоИТС,
+	ВТ_Последние.УровеньДоговора
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	CRM_Взаимодействие.Ссылка КАК Ссылка,
+	ВТ_ПоследниеДаты.Партнер КАК Партнер,
+	ВТ_ПоследниеДаты.ОтветственныйМенеджерПоИТС КАК ОтветственныйМенеджерПоИТС,
+	ВТ_ПоследниеДаты.УровеньДоговора КАК УровеньДоговора
+ПОМЕСТИТЬ ВТ_ПоследниеВзаим
+ИЗ
+	ВТ_ПоследниеДаты КАК ВТ_ПоследниеДаты
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+		ПО ВТ_ПоследниеДаты.Партнер = CRM_Взаимодействие.Партнер
+			И ВТ_ПоследниеДаты.ОтветственныйМенеджерПоИТС = CRM_Взаимодействие.Автор
+			И ВТ_ПоследниеДаты.Дата = CRM_Взаимодействие.ДатаЗавершенияВзаимодействия
+
+СГРУППИРОВАТЬ ПО
+	CRM_Взаимодействие.Ссылка,
+	ВТ_ПоследниеДаты.Партнер,
+	ВТ_ПоследниеДаты.ОтветственныйМенеджерПоИТС,
+	ВТ_ПоследниеДаты.УровеньДоговора
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	CRM_Телемаркетинг.Ссылка,
+	ВТ_ПоследниеДаты.Партнер,
+	ВТ_ПоследниеДаты.ОтветственныйМенеджерПоИТС,
+	ВТ_ПоследниеДаты.УровеньДоговора
+ИЗ
+	ВТ_ПоследниеДаты КАК ВТ_ПоследниеДаты
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ.CRM_Телемаркетинг КАК CRM_Телемаркетинг
+		ПО ВТ_ПоследниеДаты.ОтветственныйМенеджерПоИТС = CRM_Телемаркетинг.Автор
+			И ВТ_ПоследниеДаты.Дата = CRM_Телемаркетинг.Дата
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ДействующиеДоговоры.Партнер КАК Партнер,
+	ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС КАК ОтветственныйМенеджерПоИТС,
+	ВТ_ДействующиеДоговоры.УровеньДоговора КАК УровеньДоговора,
+	МИНИМУМ(CRM_Взаимодействие.ПлановаяДата) КАК ПлановаяДата
+ПОМЕСТИТЬ ВТ_Плановые
+ИЗ
+	ВТ_ДействующиеДоговоры КАК ВТ_ДействующиеДоговоры
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+		ПО ВТ_ДействующиеДоговоры.Партнер = CRM_Взаимодействие.Партнер
+			И ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС = CRM_Взаимодействие.Автор
+ГДЕ
+	CRM_Взаимодействие.ПлановаяДата &gt; &amp;Период
+	И CRM_Взаимодействие.СтатусВзаимодействия &lt;&gt; &amp;СтатусВзаимодействия
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ДействующиеДоговоры.Партнер,
+	ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС,
+	ВТ_ДействующиеДоговоры.УровеньДоговора
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Плановые.Партнер КАК Партнер,
+	ВТ_Плановые.ОтветственныйМенеджерПоИТС КАК ОтветственныйМенеджерПоИТС,
+	ВТ_Плановые.УровеньДоговора КАК УровеньДоговора,
+	МИНИМУМ(CRM_Взаимодействие.Дата) КАК Дата
+ПОМЕСТИТЬ ВТ_ПлановыеДаты
+ИЗ
+	ВТ_Плановые КАК ВТ_Плановые
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+		ПО ВТ_Плановые.Партнер = CRM_Взаимодействие.Партнер
+			И ВТ_Плановые.ОтветственныйМенеджерПоИТС = CRM_Взаимодействие.Автор
+ГДЕ
+	CRM_Взаимодействие.ПлановаяДата = ВТ_Плановые.ПлановаяДата
+	И CRM_Взаимодействие.СтатусВзаимодействия &lt;&gt; &amp;СтатусВзаимодействия
+
+СГРУППИРОВАТЬ ПО
+	ВТ_Плановые.УровеньДоговора,
+	ВТ_Плановые.Партнер,
+	ВТ_Плановые.ОтветственныйМенеджерПоИТС
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	CRM_Взаимодействие.Ссылка КАК Ссылка,
+	ВТ_ПлановыеДаты.Партнер КАК Партнер,
+	ВТ_ПлановыеДаты.ОтветственныйМенеджерПоИТС КАК ОтветственныйМенеджерПоИТС,
+	ВТ_ПлановыеДаты.УровеньДоговора КАК УровеньДоговора,
+	CRM_Взаимодействие.ПлановаяДата КАК ПлановаяДата
+ПОМЕСТИТЬ ВТ_ПлановыеВзаим
+ИЗ
+	ВТ_ПлановыеДаты КАК ВТ_ПлановыеДаты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+		ПО ВТ_ПлановыеДаты.Дата = CRM_Взаимодействие.Дата
+			И ВТ_ПлановыеДаты.Партнер = CRM_Взаимодействие.Партнер
+			И ВТ_ПлановыеДаты.ОтветственныйМенеджерПоИТС = CRM_Взаимодействие.Автор
+ГДЕ
+	CRM_Взаимодействие.СтатусВзаимодействия &lt;&gt; &amp;СтатусВзаимодействия
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ДействующиеДоговоры.Партнер КАК Партнер,
+	ВТ_ДействующиеДоговоры.УровеньДоговора КАК Договор,
+	ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС КАК Менеджер,
+	ВТ_ПоследниеВзаим.Ссылка КАК Последнее,
+	РАЗНОСТЬДАТ(НАЧАЛОПЕРИОДА(ВЫБОР
+				КОГДА ВТ_ПоследниеВзаим.Ссылка ЕСТЬ NULL
+					ТОГДА НАЧАЛОПЕРИОДА(&amp;Период, ДЕНЬ)
+				КОГДА ВТ_ПоследниеВзаим.Ссылка ССЫЛКА Документ.CRM_Взаимодействие
+					ТОГДА ВТ_ПоследниеВзаим.Ссылка.ДатаЗавершенияВзаимодействия
+				КОГДА ВТ_ПоследниеВзаим.Ссылка ССЫЛКА Документ.CRM_Телемаркетинг
+					ТОГДА ВТ_ПоследниеВзаим.Ссылка.Дата
+			КОНЕЦ, ДЕНЬ), НАЧАЛОПЕРИОДА(&amp;Период, ДЕНЬ), ДЕНЬ) КАК ВДнях,
+	ВТ_ПлановыеВзаим.Ссылка КАК Плановое,
+	ВТ_ПлановыеВзаим.ПлановаяДата КАК ПлановаяДата
+ИЗ
+	ВТ_ДействующиеДоговоры КАК ВТ_ДействующиеДоговоры
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ПлановыеВзаим КАК ВТ_ПлановыеВзаим
+		ПО ВТ_ДействующиеДоговоры.Партнер = ВТ_ПлановыеВзаим.Партнер
+			И ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС = ВТ_ПлановыеВзаим.ОтветственныйМенеджерПоИТС
+			И ВТ_ДействующиеДоговоры.УровеньДоговора = ВТ_ПлановыеВзаим.УровеньДоговора
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ПоследниеВзаим КАК ВТ_ПоследниеВзаим
+		ПО ВТ_ДействующиеДоговоры.Партнер = ВТ_ПоследниеВзаим.Партнер
+			И ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС = ВТ_ПоследниеВзаим.ОтветственныйМенеджерПоИТС
+			И ВТ_ДействующиеДоговоры.УровеньДоговора = ВТ_ПоследниеВзаим.УровеньДоговора
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ДействующиеДоговоры.УровеньДоговора,
+	ВТ_ДействующиеДоговоры.Партнер,
+	ВТ_ПлановыеВзаим.Ссылка,
+	ВТ_ДействующиеДоговоры.ОтветственныйМенеджерПоИТС,
+	ВТ_ПоследниеВзаим.Ссылка,
+	РАЗНОСТЬДАТ(НАЧАЛОПЕРИОДА(ВЫБОР
+				КОГДА ВТ_ПоследниеВзаим.Ссылка ЕСТЬ NULL
+					ТОГДА НАЧАЛОПЕРИОДА(&amp;Период, ДЕНЬ)
+				КОГДА ВТ_ПоследниеВзаим.Ссылка ССЫЛКА Документ.CRM_Взаимодействие
+					ТОГДА ВТ_ПоследниеВзаим.Ссылка.ДатаЗавершенияВзаимодействия
+				КОГДА ВТ_ПоследниеВзаим.Ссылка ССЫЛКА Документ.CRM_Телемаркетинг
+					ТОГДА ВТ_ПоследниеВзаим.Ссылка.Дата
+			КОНЕЦ, ДЕНЬ), НАЧАЛОПЕРИОДА(&amp;Период, ДЕНЬ), ДЕНЬ),
+	ВТ_ПлановыеВзаим.ПлановаяДата</query>
+	</dataSet>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>ТЕКУЩАЯДАТА()</expression>
+		<availableAsField>false</availableAsField>
+		<denyIncompleteValues>true</denyIncompleteValues>
+	</parameter>
+	<parameter>
+		<name>СтатусВзаимодействия</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Статус взаимодействия</v8:content>
+			</v8:item>
+		</title>
+		<value xsi:type="dcscor:DesignTimeValue">Справочник.CRM_СостоянияСобытий.Завершено</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Центр: Взаимодействия по клиентам ИТС</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Партнер</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Договор</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Последнее взаимодействие</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Последнее</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВДнях</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Плановое</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Менеджер</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>afc7b22d-5c8e-44c0-8231-71d7f7e45ae2</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ВДнях</dcsset:left>
+					<dcsset:comparisonType>Greater</dcsset:comparisonType>
+					<dcsset:right xsi:type="xs:decimal">30</dcsset:right>
+					<dcsset:presentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Просрочено</v8:content>
+						</v8:item>
+					</dcsset:presentation>
+					<dcsset:userSettingID>1c6d973c-427c-4f5f-851e-f668c9ddea8f</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Просрочено</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>0c61e644-c630-4ab6-b468-6f55a3e7f4ff</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>СтатусВзаимодействия</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ВДнях</dcsset:field>
+					<dcsset:orderType>Desc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection/>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ВДнях</dcsset:left>
+							<dcsset:comparisonType>Greater</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:decimal">30</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:ДосьеПлохаяОценкаЦвет</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection/>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Последнее</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:ДосьеПлохаяОценкаЦвет</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Море</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Менеджер</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

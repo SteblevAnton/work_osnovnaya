@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e48a9d81-6904-4f6c-9d9a-6a0937b9d0f3" extendedConfigurationObject="bef6081e-f377-41d6-83a1-b0e218a3fb46">
+  <producedTypes>
+    <containerType typeId="028db961-8320-4fe1-bf1d-95f7fccdcc1f" valueTypeId="f1612d64-0687-4486-92db-884c254efa68"/>
+  </producedTypes>
+  <name>ПрисоединенныйФайл</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DefinedTypeExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension>
+      <types>
+        <state>Extended</state>
+        <type>CatalogRef._центрЗадачаОВПрисоединенныеФайлы</type>
+      </types>
+      <types>
+        <state>Extended</state>
+        <type>CatalogRef.cbr_Специалист1СПрисоединенныеФайлы</type>
+      </types>
+      <types>
+        <state>Extended</state>
+        <type>CatalogRef.cbr_СобеседованияСпециалистовПрисоединенныеФайлы</type>
+      </types>
+      <types>
+        <state>Extended</state>
+        <type>CatalogRef.cbr_СертификатыСпециалистовПрисоединенныеФайлы</type>
+      </types>
+    </typeExtension>
+  </extension>
+</mdclass:DefinedType>

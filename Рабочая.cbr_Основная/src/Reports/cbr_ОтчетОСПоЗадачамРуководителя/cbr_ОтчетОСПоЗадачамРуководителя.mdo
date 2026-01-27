@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4a8a325c-0de2-4476-b38f-13863e47087d">
+  <producedTypes>
+    <objectType typeId="132787c4-8fcc-4b69-80e1-51871e24a5a4" valueTypeId="6bf1f055-d106-4d9e-83aa-0973050b9356"/>
+    <managerType typeId="829ebc98-b1ea-41c2-b6f4-1a6b8d765ea3" valueTypeId="ac3d7510-c8f4-431b-a649-b06a71d15e7f"/>
+  </producedTypes>
+  <name>cbr_ОтчетОСПоЗадачамРуководителя</name>
+  <synonym>
+    <key>ru</key>
+    <value>ОС по задачам (для руководителя)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_ОтчетОСПоЗадачамРуководителя.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="e3da8759-83cf-4c57-b181-3c744f329a89">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

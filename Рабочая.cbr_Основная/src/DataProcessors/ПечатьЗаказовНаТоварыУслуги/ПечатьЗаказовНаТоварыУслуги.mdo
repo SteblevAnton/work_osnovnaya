@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="54f1044c-08dc-4be5-bdf4-756598005bdc" extendedConfigurationObject="75316008-3969-4c56-915c-9f1fd0c75c92">
+  <producedTypes>
+    <objectType typeId="fbca5e01-0dd6-4d53-916b-15cf7cd23076" valueTypeId="f8c65229-cbb4-4f44-ae09-95f17a911549"/>
+    <managerType typeId="3e10e6fd-79ca-41c9-8c86-58692d8a8ef2" valueTypeId="8379ec49-fd4f-4289-9eac-d2cba513bbe7"/>
+  </producedTypes>
+  <name>ПечатьЗаказовНаТоварыУслуги</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <templates uuid="4916ccdf-36b7-4e3a-8c4c-fabecd35389c" extendedConfigurationObject="c87cf614-db94-4e51-a202-2346846975b7">
+    <name>ПФ_MXL_ЗаказКлиента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+  </templates>
+  <templates uuid="41098b8a-484e-4fe3-b098-33345a4f90bb" extendedConfigurationObject="8ebf3e10-bb17-42f6-93b3-734867c1384a">
+    <name>ПФ_MXL_ЗаказПоставщику</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+  </templates>
+</mdclass:DataProcessor>

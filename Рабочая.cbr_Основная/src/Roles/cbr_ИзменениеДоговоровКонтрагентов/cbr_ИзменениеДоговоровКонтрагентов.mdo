@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="54554a9f-ab7d-4333-9785-3eab36f2da89">
+  <name>cbr_ИзменениеДоговоровКонтрагентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Изменение договоров контрагентов (cbr)</value>
+  </synonym>
+</mdclass:Role>

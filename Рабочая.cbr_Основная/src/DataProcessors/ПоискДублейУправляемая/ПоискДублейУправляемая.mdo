@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6e3a6a63-461d-47b6-9b5c-7f4b9c0d2deb">
+  <producedTypes>
+    <objectType typeId="313ae099-081e-4ec2-bad8-8e24ac9c3ae5" valueTypeId="93d0d694-6798-45d0-b943-60134fc7c28f"/>
+    <managerType typeId="748bbc60-c670-4977-992f-bcd356ac93fc" valueTypeId="61ef58f0-53f5-4d97-8646-1a605320efdd"/>
+  </producedTypes>
+  <name>ПоискДублейУправляемая</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поиск ссылочных дублей / дублей записей РС и замена значений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПоискДублейУправляемая.Form.ФормаУпр</defaultForm>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <attributes uuid="0f87f533-61c3-4152-8e76-b277dce7e591">
+    <name>ВыполнятьВТранзакции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнять в транзакции</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="b9538b3c-993c-4e29-919a-c1cf6e144db9">
+    <name>КолДублей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кол дублей</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:StringValue">
+      <value>0</value>
+    </minValue>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="e9bab6cd-dc73-4a0b-b771-fed07cdfc327">
+    <name>Компоновщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Компоновщик</value>
+    </synonym>
+    <type>
+      <types>DataCompositionSettingsComposer</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="c3f0d7d4-22d9-4939-903f-399e4e733334">
+    <name>НечеткоеСходствоДанныхРеквизитов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нечеткое сходство данных реквизитов при поиске дублей</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="c64f52ed-eabc-4d14-a4df-d85648c043fe">
+    <name>ОчищатьРеквизиты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Очищать реквизиты</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="ff2f8041-9026-40df-b54e-45b5db11332d">
+    <name>ПолеСпр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поле спр</value>
+    </synonym>
+    <type/>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4ee23cf2-fbff-4d05-9740-c1ba81d7892e">
+    <name>ПомечатьНаУдаление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Помечать на удаление</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="eea85399-ba36-444f-89c7-1dc28268e1c7">
+    <name>ПроцентСходстваДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Процент сходства данных</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="3f88db75-eca8-4bc6-9952-3f92ef2ee9f5">
+    <name>РазделительСлов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разделитель слов</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>5</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="ae79004f-6136-4717-adf4-f32657dacc8e">
+    <name>СтрокаНенужныхСимволов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Строка ненужных символов</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="9239353e-6ef1-4acf-9b2c-dd0c9345149d">
+    <name>УдалятьНепосредствено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Удалять непосредствено</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2e376e52-a6d9-4050-a128-4075ddda5754">
+    <name>УчитыватьВладельца</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учитывать владельца</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="b3a1db5f-cf76-4ca3-8757-3f600be5f878">
+    <name>УчитыватьПомеченые</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учитывать помеченые</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="cdc6e5c9-dc86-479b-bad8-16ddc3881386">
+    <name>ЭтоПоискСУчетомКода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это поиск с учетом кода</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="86e2a344-8d5f-45b9-aa9a-9beef78a2cfe">
+    <name>ЭтоПроизвольныйЗапрос</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это произвольный запрос</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="849aefb1-b754-4a32-8ec6-9126d3dddb29">
+    <name>РежимОпределенияГлавногоЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим определения главного элемента</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="ea48a5dd-0810-4473-a62a-3208b4c488c5">
+    <name>ФормулаОпределенияГлавного</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формула определения главного</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="26850538-f582-4dcb-9b24-5c2c058228b0">
+    <name>ФормаУпр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поиск дублей в справочниках и ПВХ и замена значений (версия 4.7)</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="4b136a7a-c750-4871-a80a-4bbcf7ae2149">
+    <name>ФормаСсылок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма ссылок</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="92ab48a1-ac78-421c-8475-df0255ad7e6e">
+    <name>ФормаВыбораОбъектаМетаданных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора объекта метаданных</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="5195c03a-db41-4e6e-b403-43c890597590">
+    <name>ФормаВыбораРеквизитов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора реквизитов</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c59fe0fa-5ddd-4945-aec9-2cbbd12172ca">
+    <name>ФормаЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма запроса</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

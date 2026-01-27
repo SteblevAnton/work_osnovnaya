@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10f4bc7e-16d2-414b-9b3b-65aeb6d2f122">
+  <producedTypes>
+    <objectType typeId="26d793fd-659d-4df1-87a7-32d4bfc938bf" valueTypeId="7a82008e-2e32-4e3a-aa7a-e9af39fe24eb"/>
+    <managerType typeId="88e5a4c6-954f-40c8-bd73-cd9b5bc58adc" valueTypeId="a1593e20-8392-4214-aa2b-ed7be89b6e7a"/>
+  </producedTypes>
+  <name>cbr_АналитикаВходящихСТэгами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Аналитика входящих с тэгами</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_АналитикаВходящихСТэгами.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="d4df2fe0-d41c-487e-88ca-8f0e5f9635b2">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

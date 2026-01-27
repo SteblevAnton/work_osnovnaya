@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="036bea31-d5b9-485d-bb8d-92cb144f1913">
+  <producedTypes>
+    <objectType typeId="a3bdc9bc-618f-489b-8b02-ca09d665c3d4" valueTypeId="a205898f-50b3-4361-9803-3561fcfc88ef"/>
+    <managerType typeId="314c7fc6-3884-4856-8ab9-d88df5ec8cde" valueTypeId="f19fc82e-5b84-408c-a502-7ddb7ff31ea3"/>
+  </producedTypes>
+  <name>cbr_ДосрочноЗакрытыеЗадачи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Досрочно закрытые задачи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.cbr_ДосрочноЗакрытыеЗадачи.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.cbr_ДосрочноЗакрытыеЗадачи.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="455d0086-6cd9-4fcc-bac8-afcf6295be7b">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="55141aab-a323-47a1-b385-d5e45124221f">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

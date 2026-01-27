@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="77bbbf64-340e-4954-8f7e-e882822e12c8">
+  <producedTypes>
+    <objectType typeId="6c1c64c7-0402-4681-85c1-4f2c8221a09f" valueTypeId="9ffcc843-ea69-41e2-b401-387e2f255986"/>
+    <managerType typeId="5c1b1cde-2d7b-4b4c-82dd-083f1f58f1ea" valueTypeId="88c0f0a3-f91b-4a2c-a118-623daadc7f59"/>
+  </producedTypes>
+  <name>cbr_ЧасыПоЗадачам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Часы по задачам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_ЧасыПоЗадачам.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="1d96cb53-9b69-456a-8599-abcd10b57925">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

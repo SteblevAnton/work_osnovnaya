@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb427b14-123a-43ef-ab76-a7f43d67bf6e">
+  <name>cbr_ИТС_старая</name>
+  <synonym>
+    <key>ru</key>
+    <value>ИТС (старая)</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.cbr_ПодсистемаИТС</picture>
+  </picture>
+  <content>Report.cbr_ИТС</content>
+  <content>Report.cbr_ИТС_ВзаимодействияПоКлиентам</content>
+  <content>Report.cbr_ИТС_Договоры</content>
+  <content>Report.cbr_ИТС_НереализованныеПотенциалы</content>
+  <content>Report.cbr_ИТС_Обновление</content>
+  <content>Report.cbr_ИТС_ОбновленияКлиентов</content>
+  <content>Report.cbr_ИТС_Расождения</content>
+  <content>Report.cbr_ИТС_Сервисы</content>
+  <content>Report.cbr_ИТС_ОтчетПоОтслеживанию</content>
+  <content>Report.cbr_ЭффективностьПоддержки</content>
+  <content>CommonPicture.cbr_ПодсистемаИТС</content>
+</mdclass:Subsystem>

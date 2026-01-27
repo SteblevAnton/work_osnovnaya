@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5299b342-2a20-48cf-bd73-7a15bef564cf">
+  <producedTypes>
+    <objectType typeId="f12d1f76-954c-451d-9c2a-04c4066803ad" valueTypeId="7c53d891-34b0-4e3a-b057-9dece09b4fa3"/>
+    <managerType typeId="dfe148d5-ffe8-461a-9126-afb7d7d7cf02" valueTypeId="213160eb-36f1-4d26-920c-8adb801b927c"/>
+  </producedTypes>
+  <name>cbr_АнализСкидокВЗаказах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ скидок в заказах</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_АнализСкидокВЗаказах.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="524ef46d-fa86-4a29-8d87-62a6e58fc9c0">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="55974158-abec-4760-82b5-5ae65b548f60">
+  <name>cbr_ПолучитьПоказателиДляЗУП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Получить показатели (ЦБР)</value>
+  </synonym>
+  <rootURL>getindicators</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="ad29f7e1-aee8-4f6a-a8b1-33de813e94be">
+    <name>Шаблон_ЗапросПоказателей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запрос показателей</value>
+    </synonym>
+    <template>/RequestForIndicators/</template>
+    <methods uuid="bcd33b2d-33c5-4868-95ac-366e80bee991">
+      <name>Шаблон_ЗапросПоказателей</name>
+      <synonym>
+        <key>ru</key>
+        <value>Запрос показателей</value>
+      </synonym>
+      <handler>ОбработатьЗапросПолученияПоказателей</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

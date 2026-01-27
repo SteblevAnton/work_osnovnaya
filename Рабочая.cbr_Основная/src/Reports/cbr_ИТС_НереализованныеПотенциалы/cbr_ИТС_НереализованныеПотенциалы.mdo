@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="39dd1179-57cb-4a50-9eb0-0d14357c074c">
+  <producedTypes>
+    <objectType typeId="e6d7e22a-0a8a-4ec5-8468-06614ea162a8" valueTypeId="baa4e357-c002-4a16-9467-207ca71da8d1"/>
+    <managerType typeId="2c7faa77-35d5-4078-b37c-5b52a9693651" valueTypeId="7df5f193-3380-4136-b807-eb5a0a4384f9"/>
+  </producedTypes>
+  <name>cbr_ИТС_НереализованныеПотенциалы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Нереализованные потенциалы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_ИТС_НереализованныеПотенциалы.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="e9ad2976-a85a-4594-84a9-d3b9ae45e30f">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

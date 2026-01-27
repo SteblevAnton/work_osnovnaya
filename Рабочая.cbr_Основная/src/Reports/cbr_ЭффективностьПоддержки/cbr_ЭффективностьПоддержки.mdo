@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1fc61dce-a2aa-4f99-bbb9-a59a061d46d7">
+  <producedTypes>
+    <objectType typeId="b37e8c76-659a-4188-bb1d-7b78ef888891" valueTypeId="36043e87-281b-44e0-a442-75e7f3e72c99"/>
+    <managerType typeId="420cf0dc-6af3-4f01-a505-671dabe05ff6" valueTypeId="11b0530c-7d35-4fce-b1be-3875a37dae7a"/>
+  </producedTypes>
+  <name>cbr_ЭффективностьПоддержки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Эффективность поддержки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_ЭффективностьПоддержки.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="bcebe2ab-7089-4f15-84be-a19afeb75bf2">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FilterCriterion xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ea1e3c0d-660e-4a1b-aca2-91605ad18941">
+  <producedTypes>
+    <listType typeId="40b44d5b-6883-426a-b60b-1221199144ea" valueTypeId="206066b0-e343-45ff-84ab-914b8442dac0"/>
+    <managerType typeId="4cb8a8ac-8350-4d2b-8e46-2a615a211cda" valueTypeId="46406b68-08bc-4e77-b840-282431938f2c"/>
+  </producedTypes>
+  <name>cbr_СвязанныеДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Связанные документы (cbr)</value>
+  </synonym>
+  <type>
+    <types>DocumentRef.ЗаявкаНаВозвратТоваровОтКлиента</types>
+    <types>DocumentRef.ЗаказКлиента</types>
+    <types>DocumentRef.РеализацияТоваровУслуг</types>
+    <types>DocumentRef.cbr_РеализацияТоваровУслугУПР</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <content>Document.cbr_РеализацияТоваровУслугУПР.Attribute.ЗаказКлиента</content>
+</mdclass:FilterCriterion>

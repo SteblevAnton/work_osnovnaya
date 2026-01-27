@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="dc59e5fd-86b1-4ca8-ae69-f840521232ad" extendedConfigurationObject="d18164a1-2faf-45d0-a8f7-1b5402b4ad4b">
+  <producedTypes>
+    <refType typeId="d237e9c0-0201-4bac-86e6-adef295deb2b" valueTypeId="d87bd48f-f2d5-4a37-a415-9aa463b54ffa"/>
+    <listType typeId="ea73b976-0f3a-40bb-a721-28c36cdd80cd" valueTypeId="cdb3aea4-f168-4fe3-953c-cfad634c677b"/>
+    <managerType typeId="27825ade-05ec-4b23-83af-c97317d3edc0" valueTypeId="91f54157-e661-4e54-beac-a32354b1fa30"/>
+  </producedTypes>
+  <name>CRM_СтатусыПроектов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="9b6fa199-204a-492b-b75f-01c60c4e01e2" extendedConfigurationObject="14ac9d97-795c-4a81-9f07-ee2b3e75e0a0">
+    <name>ВРаботе</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

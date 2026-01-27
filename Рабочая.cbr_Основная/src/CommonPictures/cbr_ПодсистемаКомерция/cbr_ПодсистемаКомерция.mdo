@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dc33b9d9-984d-4a21-9f42-1d1b0e47f4fd">
+  <name>cbr_ПодсистемаКомерция</name>
+  <synonym>
+    <key>ru</key>
+    <value>Cbr подсистема комерция</value>
+  </synonym>
+</mdclass:CommonPicture>

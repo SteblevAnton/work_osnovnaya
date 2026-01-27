@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7eafd138-c8e2-4b20-a3f7-275e06ce1456" extendedConfigurationObject="df731a96-f427-4ef7-a0b1-7cc6d26a2d1b">
+  <producedTypes>
+    <selectionType typeId="a478d267-f404-4910-99d4-feed7995fefb" valueTypeId="19267dd1-ad9a-484a-a3d1-43c782d8b69d"/>
+    <listType typeId="42a1d058-67ec-45d5-aeb4-307cfa4a705d" valueTypeId="f8b5aa12-5725-424a-b517-96c5a161cb7e"/>
+    <managerType typeId="d8e8c8f1-2b6a-4ef6-a2b9-aa89ad829b6c" valueTypeId="26071970-6319-44ea-af44-bea5ded19e84"/>
+    <recordSetType typeId="55ea2826-22a7-4be6-a031-923350a98b6a" valueTypeId="f36a2e38-8de1-407e-9155-7cc878beeda2"/>
+    <recordKeyType typeId="43cc7149-5a73-4d8e-9288-165978cd9058" valueTypeId="f075f067-751c-48bc-a901-dd24539216cd"/>
+    <recordType typeId="29813f16-68d0-4046-9425-624657482f0f" valueTypeId="eec44f75-9d94-49f9-92e4-2402839b5b69"/>
+  </producedTypes>
+  <name>_центрЧасыПоАктамРабот</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:AccumulationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <registerType>Checked</registerType>
+  </extension>
+</mdclass:AccumulationRegister>

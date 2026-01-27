@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="dae529fc-4c0a-4ef1-824d-e6bfe7148728" extendedConfigurationObject="d6da9446-c320-4b50-89c2-f546953eb76b">
+  <producedTypes>
+    <objectType typeId="e4959c75-7bf8-4bad-a2eb-ee430eccd32a" valueTypeId="a99a2910-132b-454a-a9fb-fbaac27f2aaa"/>
+    <managerType typeId="6ddb2be6-1d85-4438-bb1b-679c42af259b" valueTypeId="66da0786-5b90-4c54-be85-ace162565a1f"/>
+  </producedTypes>
+  <name>ПечатьАктОбОказанииУслуг</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:DataProcessor>

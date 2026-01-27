@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5031cd36-e02a-4964-9165-ee74f3857f6a">
+  <name>cbr_Внедрение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Внедрение</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.cbr_ПодсистемаВнедрение</picture>
+  </picture>
+  <content>Report.cbr_ЧасыПоЗадачам</content>
+  <content>Report.cbr_СостояниеЗадачНаСогласовании</content>
+  <content>Report.cbr_ОтчетОСПоЗадаче</content>
+  <content>Report.cbr_ОтчетОСПоЗадачамРуководителя</content>
+  <content>Report.cbr_ЗадачиБезРеализаций</content>
+  <content>Report.cbr_ДосрочноЗакрытыеЗадачи</content>
+  <content>Report.cbr_ДатыОтветаНаЗапрос</content>
+  <content>CommonPicture.cbr_ПодсистемаВнедрение</content>
+  <content>Report.cbr_ПроверкаЗадачПроектов</content>
+</mdclass:Subsystem>

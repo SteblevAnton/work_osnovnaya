@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ee5b7e2-fcba-4f0f-a532-6b2e63cc18e0">
+  <producedTypes>
+    <objectType typeId="478675ff-14a2-4db8-9906-7231d92af602" valueTypeId="09b51dfb-4b96-425c-9e4a-49e8cf3c422d"/>
+    <managerType typeId="bbdac4e9-83c1-46a8-b481-029b5bf65636" valueTypeId="26e0430d-5b0a-40c5-8ff7-55315afcac47"/>
+  </producedTypes>
+  <name>cbr_ДатыОтветаНаЗапрос</name>
+  <synonym>
+    <key>ru</key>
+    <value>Даты ответа на запрос информации</value>
+  </synonym>
+  <defaultForm>Report.cbr_ДатыОтветаНаЗапрос.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.cbr_ДатыОтветаНаЗапрос.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <forms uuid="f2453e0c-1620-4e65-93f1-eb3352e5f06e">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="3ead41b5-fce0-4303-af33-cdf2331bde6e">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

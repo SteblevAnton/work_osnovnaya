@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Партнер</dataPath>
+			<field>Партнер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Партнер</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаДокумента</dataPath>
+			<field>ДатаДокумента</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата документа</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФинансовыеДокументы</dataPath>
+			<field>ФинансовыеДокументы</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Финансовые документы</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗаказКлиента</dataPath>
+			<field>ЗаказКлиента</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Касса</dataPath>
+			<field>Касса</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>АналитикаУчетаПоПартнерам</dataPath>
+			<field>АналитикаУчетаПоПартнерам</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>БанковскийСчет</dataPath>
+			<field>БанковскийСчет</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Валюта</dataPath>
+			<field>Валюта</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ИТС</dataPath>
+			<field>ИТС</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИТС</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Взаимодействие</dataPath>
+			<field>Взаимодействие</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Взаимодействие</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаВзаимодействие</dataPath>
+			<field>ДатаВзаимодействие</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата взаимодействие</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ВложенныйЗапрос.Партнер КАК Партнер,
+	ВложенныйЗапрос.Дата КАК Дата,
+	МАКСИМУМ(РасчетыСКлиентамиОбороты.Регистратор) КАК Регистратор
+ПОМЕСТИТЬ ДокументыДС1
+ИЗ
+	(ВЫБРАТЬ
+		РасчетыСКлиентамиОбороты.АналитикаУчетаПоПартнерам.Партнер КАК Партнер,
+		МАКСИМУМ(РасчетыСКлиентамиОбороты.Регистратор.Дата) КАК Дата,
+		РасчетыСКлиентамиОбороты.Регистратор.Партнер.Наименование КАК РегистраторПартнерНаименование
+	ИЗ
+		РегистрНакопления.РасчетыСКлиентами.Обороты(, , Регистратор, ) КАК РасчетыСКлиентамиОбороты
+	
+	СГРУППИРОВАТЬ ПО
+		РасчетыСКлиентамиОбороты.АналитикаУчетаПоПартнерам.Партнер,
+		РасчетыСКлиентамиОбороты.Регистратор.Партнер.Наименование) КАК ВложенныйЗапрос
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрНакопления.РасчетыСКлиентами.Обороты(, , Регистратор, ) КАК РасчетыСКлиентамиОбороты
+		ПО ВложенныйЗапрос.Партнер = РасчетыСКлиентамиОбороты.Регистратор.Контрагент.Партнер
+			И ВложенныйЗапрос.Дата = РасчетыСКлиентамиОбороты.Регистратор.Дата
+
+СГРУППИРОВАТЬ ПО
+	ВложенныйЗапрос.Партнер,
+	ВложенныйЗапрос.Дата
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ВложенныйЗапрос.РегистраторДата КАК РегистраторДата,
+	ВложенныйЗапрос.РегистраторКонтрагентПартнер КАК РегистраторКонтрагентПартнер,
+	МАКСИМУМ(ДенежныеСредстваБезналичныеОбороты.Регистратор) КАК Регистратор,
+	ВложенныйЗапрос.РегистраторКонтрагентПартнер.Наименование КАК РегистраторКонтрагентПартнерНаименование
+ПОМЕСТИТЬ ДокументыДС2
+ИЗ
+	(ВЫБРАТЬ
+		МАКСИМУМ(ДенежныеСредстваБезналичныеОбороты.Регистратор.Дата) КАК РегистраторДата,
+		ДенежныеСредстваБезналичныеОбороты.Регистратор.Контрагент.Партнер КАК РегистраторКонтрагентПартнер
+	ИЗ
+		РегистрНакопления.ДенежныеСредстваБезналичные.Обороты(, , Регистратор, ) КАК ДенежныеСредстваБезналичныеОбороты
+	
+	СГРУППИРОВАТЬ ПО
+		ДенежныеСредстваБезналичныеОбороты.Регистратор.Контрагент.Партнер) КАК ВложенныйЗапрос
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрНакопления.ДенежныеСредстваБезналичные.Обороты(, , Регистратор, ) КАК ДенежныеСредстваБезналичныеОбороты
+		ПО ВложенныйЗапрос.РегистраторКонтрагентПартнер = ДенежныеСредстваБезналичныеОбороты.Регистратор.Контрагент.Партнер
+			И ВложенныйЗапрос.РегистраторДата = ДенежныеСредстваБезналичныеОбороты.Регистратор.Дата
+
+СГРУППИРОВАТЬ ПО
+	ВложенныйЗапрос.РегистраторКонтрагентПартнер,
+	ВложенныйЗапрос.РегистраторДата,
+	ВложенныйЗапрос.РегистраторКонтрагентПартнер.Наименование
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ВложенныйЗапрос.РегистраторКонтрагентПартнер КАК РегистраторКонтрагентПартнер,
+	ВложенныйЗапрос.РегистраторДата КАК РегистраторДата,
+	МАКСИМУМ(ДенежныеСредстваНаличные.Регистратор) КАК Регистратор
+ПОМЕСТИТЬ ДокументыДС3
+ИЗ
+	(ВЫБРАТЬ РАЗЛИЧНЫЕ
+		МАКСИМУМ(ДенежныеСредстваНаличныеОбороты.Регистратор.Дата) КАК РегистраторДата,
+		ДенежныеСредстваНаличныеОбороты.Регистратор.Контрагент.Партнер КАК РегистраторКонтрагентПартнер
+	ИЗ
+		РегистрНакопления.ДенежныеСредстваНаличные.Обороты(, , Регистратор, ) КАК ДенежныеСредстваНаличныеОбороты
+	
+	СГРУППИРОВАТЬ ПО
+		ДенежныеСредстваНаличныеОбороты.Регистратор.Контрагент.Партнер) КАК ВложенныйЗапрос
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрНакопления.ДенежныеСредстваНаличные КАК ДенежныеСредстваНаличные
+		ПО ВложенныйЗапрос.РегистраторКонтрагентПартнер = ДенежныеСредстваНаличные.Регистратор.Контрагент.Партнер
+			И ВложенныйЗапрос.РегистраторДата = ДенежныеСредстваНаличные.Регистратор.Дата
+
+СГРУППИРОВАТЬ ПО
+	ВложенныйЗапрос.РегистраторКонтрагентПартнер,
+	ВложенныйЗапрос.РегистраторДата
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Партнеры.Ссылка КАК Партнер,
+	ДокументыДС3.Регистратор КАК Регистратор,
+	ДокументыДС2.Регистратор КАК Регистратор1,
+	ДокументыДС1.Регистратор КАК Регистратор2,
+	ВЫБОР
+		КОГДА ДокументыДС3.Регистратор ЕСТЬ NULL
+				И ДокументыДС2.Регистратор ЕСТЬ NULL
+				И ДокументыДС1.Регистратор ЕСТЬ NULL
+			ТОГДА "1"
+		ИНАЧЕ "0"
+	КОНЕЦ КАК Поле1
+ПОМЕСТИТЬ ДокументыДС3колонки
+ИЗ
+	Справочник.Партнеры КАК Партнеры
+		ЛЕВОЕ СОЕДИНЕНИЕ ДокументыДС1 КАК ДокументыДС1
+		ПО (ДокументыДС1.Партнер.Ссылка = Партнеры.Ссылка)
+		ЛЕВОЕ СОЕДИНЕНИЕ ДокументыДС2 КАК ДокументыДС2
+		ПО Партнеры.Ссылка = ДокументыДС2.РегистраторКонтрагентПартнер.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ ДокументыДС3 КАК ДокументыДС3
+		ПО Партнеры.Ссылка = ДокументыДС3.РегистраторКонтрагентПартнер.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ДокументыДС3колонки.Партнер КАК Партнер,
+	МАКСИМУМ(ВЫБОР
+			КОГДА ЕСТЬNULL(ДокументыДС3колонки.Регистратор.Дата, ДАТАВРЕМЯ(1, 1, 1, 1, 1, 1)) &lt;= ЕСТЬNULL(ДокументыДС3колонки.Регистратор1.Дата, ДАТАВРЕМЯ(1, 1, 1, 1, 1, 1))
+				ТОГДА ВЫБОР
+						КОГДА ЕСТЬNULL(ДокументыДС3колонки.Регистратор1.Дата, ДАТАВРЕМЯ(1, 1, 1, 1, 1, 1)) &lt;= ЕСТЬNULL(ДокументыДС3колонки.Регистратор2.Дата, ДАТАВРЕМЯ(1, 1, 1, 1, 1, 1))
+							ТОГДА ДокументыДС3колонки.Регистратор2
+						ИНАЧЕ ДокументыДС3колонки.Регистратор1
+					КОНЕЦ
+			ИНАЧЕ ВЫБОР
+					КОГДА ЕСТЬNULL(ДокументыДС3колонки.Регистратор.Дата, ДАТАВРЕМЯ(1, 1, 1, 1, 1, 1)) &lt;= ЕСТЬNULL(ДокументыДС3колонки.Регистратор2.Дата, ДАТАВРЕМЯ(1, 1, 1, 1, 1, 1))
+						ТОГДА ДокументыДС3колонки.Регистратор2
+					ИНАЧЕ ДокументыДС3колонки.Регистратор
+				КОНЕЦ
+		КОНЕЦ) КАК Документ
+ПОМЕСТИТЬ ДокументыДСПолуготовые
+ИЗ
+	ДокументыДС3колонки КАК ДокументыДС3колонки
+ГДЕ
+	ДокументыДС3колонки.Поле1 = "0"
+
+СГРУППИРОВАТЬ ПО
+	ДокументыДС3колонки.Партнер
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ДокументыДСПолуготовые.Партнер КАК Партнер,
+	ДокументыДСПолуготовые.Документ КАК Документ
+ПОМЕСТИТЬ ДокументыДСбезОтбора
+ИЗ
+	ДокументыДСПолуготовые КАК ДокументыДСПолуготовые
+ГДЕ
+	(ТИПЗНАЧЕНИЯ(ДокументыДСПолуготовые.Документ) = ЗНАЧЕНИЕ(Документ.ПоступлениеБезналичныхДенежныхСредств)
+			ИЛИ ТИПЗНАЧЕНИЯ(ДокументыДСПолуготовые.Документ) = ЗНАЧЕНИЕ(Документ.ПриходныйКассовыйОрдер)
+			ИЛИ ТИПЗНАЧЕНИЯ(ДокументыДСПолуготовые.Документ) = ЗНАЧЕНИЕ(Документ.РеализацияТоваровУслуг))
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ДокументыДСбезОтбора.Партнер КАК Партнер,
+	ДокументыДСбезОтбора.Документ КАК Документ,
+	ДокументыДСбезОтбора.Документ.Дата КАК ДокументДата
+ПОМЕСТИТЬ ДокументыДСГотовая
+ИЗ
+	ДокументыДСбезОтбора КАК ДокументыДСбезОтбора
+ГДЕ
+	ДОБАВИТЬКДАТЕ(ДокументыДСбезОтбора.Документ.Дата, ДЕНЬ, &amp;ДнейПоДокументам) &lt; &amp;ТекущаяДата
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ВложенныйЗапрос.Дата КАК Дата,
+	ВложенныйЗапрос.Партнер КАК Партнер,
+	МАКСИМУМ(CRM_Взаимодействие.Ссылка) КАК Взаимодействие
+ПОМЕСТИТЬ ВзаимодействиеВсе
+ИЗ
+	(ВЫБРАТЬ
+		МАКСИМУМ(CRM_Взаимодействие.Дата) КАК Дата,
+		CRM_Взаимодействие.Партнер КАК Партнер
+	ИЗ
+		Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+	
+	СГРУППИРОВАТЬ ПО
+		CRM_Взаимодействие.Партнер) КАК ВложенныйЗапрос
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.CRM_Взаимодействие КАК CRM_Взаимодействие
+		ПО ВложенныйЗапрос.Партнер = CRM_Взаимодействие.Партнер
+			И ВложенныйЗапрос.Дата = CRM_Взаимодействие.Дата
+
+СГРУППИРОВАТЬ ПО
+	ВложенныйЗапрос.Дата,
+	ВложенныйЗапрос.Партнер
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВзаимодействиеВсе.Партнер КАК Партнер,
+	ВзаимодействиеВсе.Взаимодействие КАК Взаимодействие
+ПОМЕСТИТЬ ВзаимодействиеГотовая
+ИЗ
+	ВзаимодействиеВсе КАК ВзаимодействиеВсе
+ГДЕ
+	ДОБАВИТЬКДАТЕ(ВзаимодействиеВсе.Дата, ДЕНЬ, &amp;ДнейПоСобытиям) &lt; &amp;ТекущаяДата
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ПартнерыДополнительныеРеквизиты.Свойство КАК Свойство,
+	ПартнерыДополнительныеРеквизиты.Значение КАК Значение,
+	ПартнерыДополнительныеРеквизиты.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ИТС
+ИЗ
+	Справочник.Партнеры.ДополнительныеРеквизиты КАК ПартнерыДополнительныеРеквизиты
+ГДЕ
+	ПартнерыДополнительныеРеквизиты.Свойство.Заголовок = "ИТС"
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Партнеры.Ссылка КАК Партнер,
+	ДокументыДСГотовая.Документ КАК Документ,
+	ВзаимодействиеГотовая.Взаимодействие КАК Взаимодействие,
+	ВЫБОР
+		КОГДА ДокументыДСГотовая.Документ ЕСТЬ NULL
+				И ВзаимодействиеГотовая.Взаимодействие ЕСТЬ NULL
+			ТОГДА "1"
+		ИНАЧЕ "0"
+	КОНЕЦ КАК Поле1,
+	ИТС.Значение КАК ИТС
+ПОМЕСТИТЬ ВременнаяТаблица1
+ИЗ
+	Справочник.Партнеры КАК Партнеры
+		ЛЕВОЕ СОЕДИНЕНИЕ ДокументыДСГотовая КАК ДокументыДСГотовая
+		ПО Партнеры.Ссылка = ДокументыДСГотовая.Партнер
+		ЛЕВОЕ СОЕДИНЕНИЕ ВзаимодействиеГотовая КАК ВзаимодействиеГотовая
+		ПО Партнеры.Ссылка = ВзаимодействиеГотовая.Партнер
+		ЛЕВОЕ СОЕДИНЕНИЕ ИТС КАК ИТС
+		ПО Партнеры.Ссылка = ИТС.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВременнаяТаблица1.Партнер КАК Партнер,
+	ВременнаяТаблица1.Документ КАК Документ,
+	ВременнаяТаблица1.Взаимодействие КАК Взаимодействие,
+	ВременнаяТаблица1.ИТС КАК ИТС
+ПОМЕСТИТЬ ВременнаяТаблица2
+ИЗ
+	ВременнаяТаблица1 КАК ВременнаяТаблица1
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВременнаяТаблица2.Партнер КАК Партнер,
+	ВЫБОР
+		КОГДА ВременнаяТаблица2.Взаимодействие ЕСТЬ NULL
+			ТОГДА ВзаимодействиеВсе.Взаимодействие
+		ИНАЧЕ ВременнаяТаблица2.Взаимодействие
+	КОНЕЦ КАК Взаимодействие,
+	ВЫБОР
+		КОГДА ВременнаяТаблица2.Документ ЕСТЬ NULL
+			ТОГДА ДокументыДСбезОтбора.Документ
+		ИНАЧЕ ВременнаяТаблица2.Документ
+	КОНЕЦ КАК ФинансовыеДокументы,
+	ВЫБОР
+		КОГДА ВременнаяТаблица2.Взаимодействие ЕСТЬ NULL
+			ТОГДА ДОБАВИТЬКДАТЕ(ВзаимодействиеВсе.Взаимодействие.Дата, ДЕНЬ, &amp;ДнейПоСобытиям)
+		ИНАЧЕ ДОБАВИТЬКДАТЕ(ВременнаяТаблица2.Взаимодействие.Дата, ДЕНЬ, &amp;ДнейПоСобытиям)
+	КОНЕЦ КАК ДатаВзаимодействие,
+	ВЫБОР
+		КОГДА ВременнаяТаблица2.Документ ЕСТЬ NULL
+			ТОГДА ДОБАВИТЬКДАТЕ(ДокументыДСбезОтбора.Документ.Дата, ДЕНЬ, &amp;ДнейПоДокументам)
+		ИНАЧЕ ДОБАВИТЬКДАТЕ(ВременнаяТаблица2.Документ.Дата, ДЕНЬ, &amp;ДнейПоДокументам)
+	КОНЕЦ КАК ДатаДокумента,
+	ВЫБОР
+		КОГДА ВременнаяТаблица2.ИТС ЕСТЬ NULL
+			ТОГДА "Нет"
+		ИНАЧЕ "Да"
+	КОНЕЦ КАК ИТС
+ПОМЕСТИТЬ ВТ_ИТОГ
+ИЗ
+	ВременнаяТаблица2 КАК ВременнаяТаблица2
+		ЛЕВОЕ СОЕДИНЕНИЕ ВзаимодействиеВсе КАК ВзаимодействиеВсе
+		ПО ВременнаяТаблица2.Партнер = ВзаимодействиеВсе.Партнер
+		ЛЕВОЕ СОЕДИНЕНИЕ ДокументыДСбезОтбора КАК ДокументыДСбезОтбора
+		ПО ВременнаяТаблица2.Документ = ДокументыДСбезОтбора.Документ
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ИТОГ.Партнер КАК Партнер,
+	ВТ_ИТОГ.Взаимодействие КАК Взаимодействие,
+	ВТ_ИТОГ.ФинансовыеДокументы КАК ФинансовыеДокументы,
+	ВТ_ИТОГ.ДатаВзаимодействие КАК ДатаВзаимодействие,
+	ВТ_ИТОГ.ДатаДокумента КАК ДатаДокумента,
+	ВТ_ИТОГ.ИТС КАК ИТС
+ИЗ
+	ВТ_ИТОГ КАК ВТ_ИТОГ
+{ГДЕ
+	(ВЫБОР
+			КОГДА &amp;ВыводитьВсе
+				ТОГДА ИСТИНА
+			ИНАЧЕ НЕ ВТ_ИТОГ.ДатаВзаимодействие &gt; &amp;ТекущаяДата
+					ИЛИ НЕ ВТ_ИТОГ.ДатаДокумента &gt; &amp;ТекущаяДата
+		КОНЕЦ)}</query>
+	</dataSet>
+	<parameter>
+		<name>ТекущаяДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Текущая дата</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДнейПоДокументам</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дней по документам</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>0</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">0</value>
+		<useRestriction>false</useRestriction>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ДнейПоСобытиям</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дней по событиям</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>0</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">0</value>
+		<useRestriction>false</useRestriction>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>НачалоПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>КонецПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ВыводитьВсе</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Выводить все</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:boolean</v8:Type>
+		</valueType>
+		<value xsi:type="xs:boolean">false</value>
+		<useRestriction>false</useRestriction>
+		<use>Always</use>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Активность по клиентам</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Партнер</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Взаимодействие</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ФинансовыеДокументы</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ИТС</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:left xsi:type="dcscor:Field">Партнер.ОсновнойМенеджер</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>7d995873-5bfb-4c0f-9773-9bf6f7fd6f7a</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Менеджер</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ТекущаяДата</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfThisDay</v8:variant>
+					</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ДнейПоДокументам</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">30</dcscor:value>
+					<dcsset:userSettingID>4204e185-de82-4008-b5e9-49d69c491dd5</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ДнейПоСобытиям</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">60</dcscor:value>
+					<dcsset:userSettingID>d69bab55-b973-4177-9cfb-9c3a7768b41e</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьВсе</dcscor:parameter>
+					<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					<dcsset:userSettingID>a54bacc2-7d7d-48f7-817e-e8248d9ce171</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>Партнер</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ФинансовыеДокументы</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>Интерес</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Взаимодействие</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ДатаВзаимодействие</dcsset:left>
+							<dcsset:comparisonType>Less</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:Field">ПараметрыДанных.ТекущаяДата</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#78B9EB</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ФинансовыеДокументы</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ДатаДокумента</dcsset:left>
+							<dcsset:comparisonType>Less</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:Field">ПараметрыДанных.ТекущаяДата</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#78B9EB</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ИТС</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ИТС</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">Нет</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Море</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">Output</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">Output</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

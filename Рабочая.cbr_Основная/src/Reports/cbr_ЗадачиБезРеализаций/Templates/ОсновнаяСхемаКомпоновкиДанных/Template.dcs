@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Задача</dataPath>
+			<field>Задача</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Партнер</dataPath>
+			<field>Партнер</field>
+			<valueType>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:CatalogRef.Партнеры</v8:Type>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТекущийСтатус</dataPath>
+			<field>ТекущийСтатус</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерСтроки</dataPath>
+			<field>НомерСтроки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Направление</dataPath>
+			<field>Направление</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Постановщик</dataPath>
+			<field>Постановщик</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ответственный</dataPath>
+			<field>Ответственный</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТипЗадачи</dataPath>
+			<field>ТипЗадачи</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидЗадачи</dataPath>
+			<field>ВидЗадачи</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РаботаПоФакту</dataPath>
+			<field>РаботаПоФакту</field>
+			<valueType>
+				<v8:Type>xs:boolean</v8:Type>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Месяц</dataPath>
+			<field>Месяц</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Исполнитель</dataPath>
+			<field>Исполнитель</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Статус</dataPath>
+			<field>Статус</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ЗадачиОВ_ТекущееСостояниеЗадач.Задача КАК Задача,
+	СУММА(ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.НомерСтроки) КАК НомерСтроки,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Постановщик КАК Постановщик,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Ответственный КАК Ответственный,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус КАК ТекущийСтатус,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Направление КАК Направление,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Партнер КАК Партнер,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТипЗадачи КАК ТипЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ВидЗадачи КАК ВидЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.РаботаПоФакту КАК РаботаПоФакту,
+	ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Месяц КАК Месяц,
+	ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Исполнитель КАК Исполнитель,
+	"Нет реализации" КАК Статус
+ПОМЕСТИТЬ Т_ПредТаб
+ИЗ
+	РегистрСведений.ЗадачиОВ_ТекущееСостояниеЗадач КАК ЗадачиОВ_ТекущееСостояниеЗадач
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ._центрЗадачаОВ.РеализацииПоЗадаче КАК ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче
+		ПО ЗадачиОВ_ТекущееСостояниеЗадач.Задача = ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Ссылка
+ГДЕ
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус &lt;&gt; ЗНАЧЕНИЕ(Перечисление._центрСтатусыЗадач.Закрыта)
+	И ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Реализация = ЗНАЧЕНИЕ(Документ.РеализацияТоваровУслуг.ПустаяСсылка)
+	И НЕ ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.ЧасыЗачтены
+	И ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.ПлатныеЧасы + ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.БесплатныеЧасы + ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.ИТСЧасы + ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.ЧасыУстановки &gt; 0
+
+СГРУППИРОВАТЬ ПО
+	ЗадачиОВ_ТекущееСостояниеЗадач.Задача,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Постановщик,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Ответственный,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Направление,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Партнер,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТипЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ВидЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.РаботаПоФакту,
+	ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Месяц,
+	ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Исполнитель
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ЗадачиОВ_ТекущееСостояниеЗадач.Задача,
+	СУММА(ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.НомерСтроки),
+	ЗадачиОВ_ТекущееСостояниеЗадач.Постановщик,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Ответственный,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Направление,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Партнер,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТипЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ВидЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.РаботаПоФакту,
+	ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Месяц,
+	ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Исполнитель,
+	"Пограничная задача"
+ИЗ
+	РегистрСведений.ЗадачиОВ_ТекущееСостояниеЗадач КАК ЗадачиОВ_ТекущееСостояниеЗадач
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ._центрЗадачаОВ.РеализацииПоЗадаче КАК ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче
+		ПО ЗадачиОВ_ТекущееСостояниеЗадач.Задача = ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Ссылка
+ГДЕ
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус &lt;&gt; ЗНАЧЕНИЕ(Перечисление._центрСтатусыЗадач.Закрыта)
+	И ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Реализация = ЗНАЧЕНИЕ(Документ.РеализацияТоваровУслуг.ПустаяСсылка)
+	И ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.ЧасыЗачтены
+	И ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.ПлатныеЧасы + ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.БесплатныеЧасы + ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.ИТСЧасы + ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.ЧасыУстановки &gt; 0
+
+СГРУППИРОВАТЬ ПО
+	ЗадачиОВ_ТекущееСостояниеЗадач.Задача,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Постановщик,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Ответственный,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Направление,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Партнер,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТипЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ВидЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.РаботаПоФакту,
+	ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Месяц,
+	ЗадачиОВ_ЗадачаОВРеализацииПоЗадаче.Исполнитель
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Т_ПредТаб.Задача КАК Задача,
+	Т_ПредТаб.НомерСтроки КАК НомерСтроки,
+	Т_ПредТаб.Постановщик КАК Постановщик,
+	Т_ПредТаб.Ответственный КАК Ответственный,
+	Т_ПредТаб.ТекущийСтатус КАК ТекущийСтатус,
+	Т_ПредТаб.Направление КАК Направление,
+	Т_ПредТаб.Партнер КАК Партнер,
+	Т_ПредТаб.ТипЗадачи КАК ТипЗадачи,
+	Т_ПредТаб.ВидЗадачи КАК ВидЗадачи,
+	Т_ПредТаб.РаботаПоФакту КАК РаботаПоФакту,
+	Т_ПредТаб.Месяц КАК Месяц,
+	Т_ПредТаб.Исполнитель КАК Исполнитель,
+	Т_ПредТаб.Статус КАК Статус
+ИЗ
+	Т_ПредТаб КАК Т_ПредТаб
+ГДЕ
+	ЕСТЬNULL(Т_ПредТаб.НомерСтроки, 0) &gt; 0</query>
+	</dataSet>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Задачи без реализаций</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Постановщик</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Задача</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Статус</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Задача</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>de8b41d5-69aa-4565-aaf4-cc3ddff3f4c9</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ТипЗадачи</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>94c42846-e8c0-424d-8af1-727680da5763</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ВидЗадачи</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>0834ff4c-f012-45e0-819a-d2b755ee54b0</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ТекущийСтатус</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>021e5502-f6f8-40c9-913f-292c47a31c4d</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Партнер</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>aa5281e2-22e0-46c1-b491-806d5f190f8e</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">РаботаПоФакту</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					<dcsset:userSettingID>06616ffa-0e80-4152-aa61-1554c7c4682a</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Месяц</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:right xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">Custom</v8:variant>
+						<v8:date>0001-01-01T00:00:00</v8:date>
+					</dcsset:right>
+					<dcsset:userSettingID>0a709734-4f2e-46dd-a0bd-f9de61df1da5</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Исполнитель</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>e229ec60-0b42-4ba8-b85c-4bf73889ea22</dcsset:userSettingID>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>Статус</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Статус</dcsset:left>
+							<dcsset:comparisonType>Contains</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:string">Пограничная задача</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#FF0000</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Античный</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Постановщик</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Задача</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Статус</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

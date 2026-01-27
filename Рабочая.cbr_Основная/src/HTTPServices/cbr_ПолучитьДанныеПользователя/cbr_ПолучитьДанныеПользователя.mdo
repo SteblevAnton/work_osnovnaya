@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c16aca8f-2558-4ec0-b95a-1767ee43348c">
+  <name>cbr_ПолучитьДанныеПользователя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Получить данные пользователя</value>
+  </synonym>
+  <rootURL>getUserData</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="40957f14-0b42-48a8-abbc-90bc1dccb24e">
+    <name>GetUserData</name>
+    <synonym>
+      <key>ru</key>
+      <value>Get user data</value>
+    </synonym>
+    <template>/getUserData/</template>
+    <methods uuid="bf481baf-4954-4ea3-a6d1-732fe9572501">
+      <name>getUserData</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get user data</value>
+      </synonym>
+      <handler>GetUserDatagetUserData</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

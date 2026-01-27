@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5adf5803-f6d7-478e-a36e-79d5d26ead07">
+  <name>cbr_ПодсистемаВнедрение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема Внедрение (cbr)</value>
+  </synonym>
+</mdclass:Role>

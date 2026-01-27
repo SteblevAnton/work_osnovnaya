@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dc1de5eb-4b49-4b95-9ea9-e2240912ca43">
+  <name>cbr_Менеджер_Основная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Менеджер (ЦБР)</value>
+  </synonym>
+</mdclass:Role>

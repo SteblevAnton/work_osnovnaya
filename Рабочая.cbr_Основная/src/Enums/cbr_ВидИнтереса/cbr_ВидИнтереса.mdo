@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a47b51dc-8a0f-4450-a602-35e761c5be82" extendedConfigurationObject="b96327b4-791a-44dd-bc9f-44fbcf53f72e">
+  <producedTypes>
+    <refType typeId="1bf0ee67-13ba-4705-8811-96923a0a0d9a" valueTypeId="1b0c0c6c-086e-4846-bc02-b6ad4bafdc4d"/>
+    <listType typeId="2847249f-0fc1-4af2-b627-dd257c8feb10" valueTypeId="ea82cc1f-e9ed-4622-9c26-29a124e506de"/>
+    <managerType typeId="6fb9b3aa-8d38-4190-926e-39a2ed4e6d91" valueTypeId="742df4a9-e62c-4847-9b63-a66e01b6d4ba"/>
+  </producedTypes>
+  <name>cbr_ВидИнтереса</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="9895aa33-996f-4973-b503-a42b32ffd31c" extendedConfigurationObject="658ce67d-e2a7-4149-83c6-71c2ae2998e4">
+    <name>ИТС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f3e8833e-972b-4a95-bd56-f3fd581a1c4b" extendedConfigurationObject="054b9494-84c2-49ab-8ea3-fb5f30c27bc1">
+  <producedTypes>
+    <objectType typeId="59bdf771-40cf-4b9d-9a71-1a2b24c6cadd" valueTypeId="a150d3d6-fb2d-4833-b68a-0d1eae98835a"/>
+    <refType typeId="232307a0-b977-4e5d-9871-6b95b8994238" valueTypeId="81c4fc6a-b72b-400c-a81e-f7d09a9fb90f"/>
+    <selectionType typeId="733e6cfc-c918-47e2-a4e1-a8dc0091f9b5" valueTypeId="9b14e974-74ec-46ff-bd63-657296a702fc"/>
+    <listType typeId="1fcf930d-1a91-4d65-8ed5-1f4b6af94c2d" valueTypeId="83de1512-c021-4ab2-82b5-aa47b2836ba6"/>
+    <managerType typeId="cbc8f84b-4468-4154-9679-d29912af0425" valueTypeId="c12f9051-ae83-488e-b054-b88f3b873da2"/>
+  </producedTypes>
+  <name>cbr_Специалист1С</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

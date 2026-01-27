@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="68b09257-edc5-466d-b655-2aa7d7e4a915">
+  <name>cbr_ПодсистемаИТС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема ИТС (cbr)</value>
+  </synonym>
+</mdclass:Role>

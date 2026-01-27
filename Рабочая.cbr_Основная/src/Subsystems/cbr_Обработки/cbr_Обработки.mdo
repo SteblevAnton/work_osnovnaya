@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6d2be88c-fee1-45f1-ad57-c73e39527221">
+  <name>cbr_Обработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.ОбновитьСправочникИдентификаторыОбъектовМетаданных</content>
+  <content>DataProcessor.ПоискДублейУправляемая</content>
+  <content>DataProcessor.УдалениеОбъектовУниверсальнаяУправляемая</content>
+  <content>DataProcessor.ИзменениеЗаписейРегистровСведенийНакопленияУФ</content>
+</mdclass:Subsystem>

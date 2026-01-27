@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="97c6835a-168b-4a4d-8895-80076603a33e">
+  <name>cbr_ОсновныеПроцедурыПоОбъектамСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оосновные процедуры по объектам сервер</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b36982e-38a0-48b4-8b44-2e6ae3fda5f1">
+  <producedTypes>
+    <objectType typeId="d5bcb687-29fb-4b37-923c-ffc703be942d" valueTypeId="25ce9841-cdd4-40e8-8fe4-61caf98bbfbe"/>
+    <managerType typeId="6adadf9b-9d1a-4325-a676-1204d5cc56d4" valueTypeId="c5182906-739f-492e-b57b-7f8353c7b231"/>
+  </producedTypes>
+  <name>ИзменениеЗаписейРегистровСведенийНакопленияУФ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Изменение записей регистров сведений и накопления (УФ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ИзменениеЗаписейРегистровСведенийНакопленияУФ.Form.Форма</defaultForm>
+  <attributes uuid="8f4272e3-9bc2-4378-a777-97878e574662">
+    <name>Построитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Построитель</value>
+    </synonym>
+    <type>
+      <types>ReportBuilder</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="513e8c59-3a82-4f6c-96d0-2816925deea6">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f04b126f-1fd0-4bd6-b0d0-d5828c3bbe4b">
+    <name>ФормаВыбораРегистра</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора регистра</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5e4c68fe-9cb8-4c16-b9a7-bb89929d86ed" extendedConfigurationObject="2a6114db-ef78-420d-aa53-3be923e70d65">
+  <producedTypes>
+    <refType typeId="20bacc0f-7df2-4ac6-8f07-365560faf73a" valueTypeId="b7ae7630-e4d8-4a4b-a9d2-768e20e58ba5"/>
+    <listType typeId="9c8c57fd-59f7-4a3d-8925-d5ad6ce90021" valueTypeId="dd253094-fbe0-4429-9c93-0263d4cbb339"/>
+    <managerType typeId="010b1d3f-20c0-481b-84eb-d6e1be90bc2c" valueTypeId="93e58c2b-f8ca-46b2-b02d-7dc7023e4377"/>
+  </producedTypes>
+  <name>ТипыКомиссииЗаБанковскиеПереводы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="87491a88-ab15-448e-a546-7395f53eb14d" extendedConfigurationObject="21785977-ef12-4fca-b8a7-6b3619f163d3">
+    <name>BEN</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="337ae623-79e3-42a6-8714-c9d65cc7ba51" extendedConfigurationObject="79b19200-3819-40d9-b360-4f8298164166">
+    <name>SHA</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="45bbf760-3ceb-4054-880c-a26be1fd9adc" extendedConfigurationObject="cfdd90c0-fa97-4af1-9dd2-ba542382d7d7">
+    <name>OUR</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="11b49bef-c85c-4845-b6eb-6d2fc882cbb8" extendedConfigurationObject="59afd471-d060-43ed-bc09-86b5b5a4a65b">
+  <producedTypes>
+    <objectType typeId="10818e0d-2e3d-4cfd-815f-705240d1becf" valueTypeId="626ae721-7e59-40e0-8c88-e907407fb04a"/>
+    <refType typeId="002179e6-a3fa-4140-8e65-b33dc296ad4f" valueTypeId="ad461e13-9c43-42a3-9c7d-b03603a5dfe6"/>
+    <selectionType typeId="ec92d80b-02f8-4f11-af2f-ac187b660007" valueTypeId="8d5e4210-3ac5-4b55-814f-de12aa26a60e"/>
+    <listType typeId="140a19ab-6733-410a-92c7-4bc2641c5b71" valueTypeId="8bff1ef8-5eb3-4c4c-b71c-d804e8f2fe6f"/>
+    <managerType typeId="0f9996da-f5ca-4e72-a4df-79aa98531bfc" valueTypeId="2ffd9da4-de6f-40a0-8e6c-fde5c234528f"/>
+  </producedTypes>
+  <name>ПоступлениеБезналичныхДенежныхСредств</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <registerRecords>AccumulationRegister.cbr_ОжидаемыеОплаты</registerRecords>
+  <registerRecords>AccumulationRegister._центрРезультатыПоказателей</registerRecords>
+  <forms uuid="c02bbaf2-2d2c-4aa7-8d8c-ea6252062e94" extendedConfigurationObject="3dfaabf2-4743-4e97-8328-0ed52559e67b">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

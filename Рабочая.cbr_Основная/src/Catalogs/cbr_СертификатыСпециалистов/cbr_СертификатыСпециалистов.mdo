@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bcebc0c9-c4ec-4239-a129-a30172ad1d06" extendedConfigurationObject="f41b2828-37fa-4034-8d0d-371eb978a9a5">
+  <producedTypes>
+    <objectType typeId="9efa7712-8b33-46ba-bbf4-a03dfb96c297" valueTypeId="93c757e9-936c-4a4c-8149-05795338a80b"/>
+    <refType typeId="8cca7776-42da-45a0-8166-34d963d770a6" valueTypeId="81809fbe-b8fc-4c3d-9a60-e3763efb3270"/>
+    <selectionType typeId="84af884d-8941-415c-9919-595f285789c2" valueTypeId="9cda5dd1-42c6-4ac0-bee3-447c333ee23c"/>
+    <listType typeId="4b373f5e-ac73-45cd-b622-405dbd632413" valueTypeId="5b6fcd4a-19cb-4c0c-bed5-a3e1a7b01e25"/>
+    <managerType typeId="6b71b0a0-8572-442d-955a-c5931afe6c62" valueTypeId="a9b6349d-6115-475a-937b-60c74600d824"/>
+  </producedTypes>
+  <name>cbr_СертификатыСпециалистов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

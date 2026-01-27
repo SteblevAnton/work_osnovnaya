@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОтправкиЗапроса</dataPath>
+			<field>ДатаОтправкиЗапроса</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата отправки запроса</v8:content>
+				</v8:item>
+			</title>
+			<valueType>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Направление</dataPath>
+			<field>Направление</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Направление</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ответственный</dataPath>
+			<field>Ответственный</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТипЗапроса</dataPath>
+			<field>ТипЗапроса</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип запроса</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Задача</dataPath>
+			<field>Задача</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+			<valueType>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d5p1:DocumentRef._центрЗадачаОВ</v8:Type>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТекущаяДата</dataPath>
+			<field>ТекущаяДата</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущая дата</v8:content>
+				</v8:item>
+			</title>
+			<valueType>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</valueType>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Постановщик</dataPath>
+			<field>Постановщик</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Постановщик</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Партнер</dataPath>
+			<field>Партнер</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТекущийСтатус</dataPath>
+			<field>ТекущийСтатус</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТипЗадачи</dataPath>
+			<field>ТипЗадачи</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидЗадачи</dataPath>
+			<field>ВидЗадачи</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ЗадачиОВ_ИсторияИзмененияЗадач.Задача КАК Задача,
+	МАКСИМУМ(ЗадачиОВ_ИсторияИзмененияЗадач.НомерЗаписи) КАК НомерЗаписи,
+	МАКСИМУМ(ЗадачиОВ_ИсторияИзмененияЗадач.Период) КАК Период,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Постановщик КАК Постановщик,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Направление КАК Направление,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Ответственный КАК Ответственный,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус КАК ТекущийСтатус,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Партнер КАК Партнер,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТипЗадачи КАК ТипЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ВидЗадачи КАК ВидЗадачи
+ПОМЕСТИТЬ ПоследниеЗаписиИстории
+ИЗ
+	РегистрСведений.ЗадачиОВ_ИсторияИзмененияЗадач КАК ЗадачиОВ_ИсторияИзмененияЗадач
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ЗадачиОВ_ТекущееСостояниеЗадач КАК ЗадачиОВ_ТекущееСостояниеЗадач
+		ПО ЗадачиОВ_ИсторияИзмененияЗадач.Задача = ЗадачиОВ_ТекущееСостояниеЗадач.Задача
+ГДЕ
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус = ЗНАЧЕНИЕ(Перечисление._центрСтатусыЗадач.ЗапросИнформации)
+
+СГРУППИРОВАТЬ ПО
+	ЗадачиОВ_ИсторияИзмененияЗадач.Задача,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Постановщик,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Направление,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Ответственный,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус,
+	ЗадачиОВ_ТекущееСостояниеЗадач.Партнер,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТипЗадачи,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ВидЗадачи
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ЗадачиОВ_ИсторияИзмененияЗадач.Задача КАК Задача,
+	ВЫБОР
+		КОГДА ЗадачиОВ_ИсторияИзмененияЗадач.ТипИзменения = ЗНАЧЕНИЕ(Перечисление.cbr_ТипыЗапросаИнформации.ЗапросНаВнесениеИзменений)
+				ИЛИ ЗадачиОВ_ИсторияИзмененияЗадач.ТипИзменения = ЗНАЧЕНИЕ(Перечисление.cbr_ТипыЗапросаИнформации.ЗапросНаПродлениеСроков)
+				ИЛИ ЗадачиОВ_ИсторияИзмененияЗадач.ТипИзменения = ЗНАЧЕНИЕ(Перечисление.cbr_ТипыЗапросаИнформации.Переоценка)
+				ИЛИ ЗадачиОВ_ИсторияИзмененияЗадач.ТипИзменения = ЗНАЧЕНИЕ(Перечисление.cbr_ТипыЗапросаИнформации.ОтменаЭтапа)
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.cbr_ТипыЗапросаИнформации.ЗапросНаВнесениеИзменений)
+		КОГДА ЗадачиОВ_ИсторияИзмененияЗадач.ТипИзменения = ЗНАЧЕНИЕ(Перечисление.cbr_ТипыЗапросаИнформации.ЗапросНаСогласование)
+			ТОГДА ЗНАЧЕНИЕ(Перечисление._центрТипыЗапросаИнформации.ЗапросНаСогласование)
+		ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.cbr_ТипыЗапросаИнформации.УточнениеИнформации)
+	КОНЕЦ КАК ТипЗапроса,
+	ПоследниеЗаписиИстории.Период КАК Период,
+	ПоследниеЗаписиИстории.Постановщик КАК Постановщик,
+	ПоследниеЗаписиИстории.Направление КАК Направление,
+	ПоследниеЗаписиИстории.Ответственный КАК Ответственный,
+	ПоследниеЗаписиИстории.ТекущийСтатус КАК ТекущийСтатус,
+	ПоследниеЗаписиИстории.Партнер КАК Партнер,
+	ПоследниеЗаписиИстории.ТипЗадачи КАК ТипЗадачи,
+	ПоследниеЗаписиИстории.ВидЗадачи КАК ВидЗадачи
+ПОМЕСТИТЬ ЗаписиИстории
+ИЗ
+	ПоследниеЗаписиИстории КАК ПоследниеЗаписиИстории
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ЗадачиОВ_ИсторияИзмененияЗадач КАК ЗадачиОВ_ИсторияИзмененияЗадач
+		ПО ПоследниеЗаписиИстории.Задача = ЗадачиОВ_ИсторияИзмененияЗадач.Задача
+			И ПоследниеЗаписиИстории.НомерЗаписи = ЗадачиОВ_ИсторияИзмененияЗадач.НомерЗаписи
+			И ПоследниеЗаписиИстории.Период = ЗадачиОВ_ИсторияИзмененияЗадач.Период
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ЗаписиИстории.Задача КАК Задача,
+	ЗаписиИстории.Постановщик КАК Постановщик,
+	ЗаписиИстории.Направление КАК Направление,
+	ЗаписиИстории.Ответственный КАК Ответственный,
+	ЗаписиИстории.Период КАК ДатаОтправкиЗапроса,
+	&amp;ТекДата КАК ТекущаяДата,
+	ЗаписиИстории.ТипЗапроса КАК ТипЗапроса,
+	ЗаписиИстории.ТекущийСтатус КАК ТекущийСтатус,
+	ЗаписиИстории.Партнер КАК Партнер,
+	ЗаписиИстории.ТипЗадачи КАК ТипЗадачи,
+	ЗаписиИстории.ВидЗадачи КАК ВидЗадачи
+ИЗ
+	ЗаписиИстории КАК ЗаписиИстории</query>
+	</dataSet>
+	<calculatedField>
+		<dataPath>ДнейНаСогласовании</dataPath>
+		<expression>ЗадачиОВ_РаботаСЗадачамиСервер.ПолучитьКоличествоДнейИЧасов(ДатаОтправкиЗапроса, ТекущаяДата, Истина)
+</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дней на согласовании</v8:content>
+			</v8:item>
+		</title>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ЧасовНаСогласовании</dataPath>
+		<expression>ЗадачиОВ_РаботаСЗадачамиСервер.ПолучитьКоличествоДнейИЧасов(ДатаОтправкиЗапроса, ТекущаяДата, Ложь, Истина)</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Часов на согласовании</v8:content>
+			</v8:item>
+		</title>
+	</calculatedField>
+	<parameter>
+		<name>ТекДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Тек дата</v8:content>
+			</v8:item>
+		</title>
+		<value xsi:nil="true"/>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Состояние задач на согласовании</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Ответственный</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Постановщик</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ТипЗапроса</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Задача</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДнейНаСогласовании</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЧасовНаСогласовании</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Задача</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>8994c1e4-a065-4353-950b-5c594ce099b7</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ТипЗадачи</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>fd818996-b86d-4709-9628-aea88e9a8343</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ВидЗадачи</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>216a51b8-2bd2-4857-8a92-8c0ffbd8167d</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ТекущийСтатус</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>eabc9998-d68b-499d-bc27-c6a000c9545b</dcsset:userSettingID>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Море</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Ответственный</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>ТипЗапроса</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>Постановщик</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+						<dcsset:item xsi:type="dcsset:StructureItemGroup">
+							<dcsset:order>
+								<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+							</dcsset:order>
+							<dcsset:selection>
+								<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+							</dcsset:selection>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

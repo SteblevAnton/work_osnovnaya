@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2dbf9d53-b2fb-4324-9720-9590e64efe8d" extendedConfigurationObject="46ded217-49fa-425b-8cbd-44479b72923e">
+  <producedTypes>
+    <selectionType typeId="75cdc0dc-1902-4514-bd24-4f7a006887a5" valueTypeId="0db99564-ee97-49f0-9e3c-ee484ff06e87"/>
+    <listType typeId="9ed5c1d8-6e93-4824-beca-78e2988e08dd" valueTypeId="ce20d019-4e76-404d-8235-6d713db10471"/>
+    <managerType typeId="5d717b03-4fdf-4be6-a213-a5115e545e36" valueTypeId="9bbc781e-2cbd-4d9b-82c5-084083c3031d"/>
+    <recordSetType typeId="e069de62-b40e-468e-b993-b8eefd8e448c" valueTypeId="487ce360-2834-4363-b38f-3cb18d7baa86"/>
+    <recordKeyType typeId="b72958a2-37b5-4a46-8a86-98bca7d8868b" valueTypeId="dd7f80a2-f200-4e3e-bf9b-5d040e0802f1"/>
+    <recordType typeId="b5686f9b-68b0-4352-af38-d7612832ef76" valueTypeId="a2f8e9c8-984b-442b-b73b-99533546f1dc"/>
+  </producedTypes>
+  <name>cbr_ОстаткиЧасовДляРеализацииУПР</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:AccumulationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <registerType>Checked</registerType>
+  </extension>
+</mdclass:AccumulationRegister>

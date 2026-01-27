@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34649c0f-ad26-45b7-992c-6f2ffd01f076">
+  <name>cbr_ПодсистемаИТС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема ИТС</value>
+  </synonym>
+</mdclass:CommonPicture>

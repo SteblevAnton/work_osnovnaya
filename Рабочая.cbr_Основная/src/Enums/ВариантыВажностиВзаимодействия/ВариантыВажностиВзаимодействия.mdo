@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="dc2b1af7-04d4-431a-b9bb-31e7aa748d50" extendedConfigurationObject="97e853dc-065f-4c6d-84cb-3d3aff367b22">
+  <producedTypes>
+    <refType typeId="35ca517c-d737-449e-aa71-2f479c0ef95a" valueTypeId="d6b27bbb-d0ad-4e4e-8bfa-9935beb0fce1"/>
+    <listType typeId="61de88c8-9d57-41e3-8853-caef88eafebc" valueTypeId="1bbdec58-00da-45fc-acd4-54bd51cd6e84"/>
+    <managerType typeId="830c2c8e-c964-41dd-8722-6d984d8d455d" valueTypeId="44ec6f57-263a-408d-8c78-5c624991e00f"/>
+  </producedTypes>
+  <name>ВариантыВажностиВзаимодействия</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="5c5dbe97-5312-474c-a7cc-d55eb93e5a79" extendedConfigurationObject="c996532a-8795-4136-8a40-9bb4b263277c">
+    <name>Обычная</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="110e0085-43ab-4b66-8b23-83988387bed8" extendedConfigurationObject="64c77788-fc49-4979-8163-949a891bd8b7">
+    <name>Высокая</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="4807781b-804a-4481-9f56-3441f36f830d" extendedConfigurationObject="2f1fdf47-2627-496f-9e1f-77019abb2104">
+    <name>Низкая</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

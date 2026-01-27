@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b73251fc-d16d-46c5-9e51-052fb8278df9" extendedConfigurationObject="afa0c775-67d2-41ec-9aa6-6ac947dfbdc6">
+  <producedTypes>
+    <objectType typeId="eea7ddf8-28df-4670-9fa5-2b725765fd25" valueTypeId="9455132c-56df-4739-b3d4-fd2fd7608980"/>
+    <refType typeId="cc27f743-5fa4-46cf-9851-1dfabd4e7722" valueTypeId="f042f88d-b384-4b93-b30c-ca376e72f042"/>
+    <selectionType typeId="a7d7fadf-aa2e-4a6f-a4cf-e7c1afb1a40f" valueTypeId="69d2a120-d3b2-4166-ab6c-87fcd7aff544"/>
+    <listType typeId="b60234c1-51fb-455c-9a8a-477b8816377b" valueTypeId="e083d088-99b1-47f9-92df-92e45d7ece48"/>
+    <managerType typeId="6f989dc4-2871-4376-965d-5be3f760e660" valueTypeId="811d618d-c61f-4fd8-a413-06166d394dbb"/>
+  </producedTypes>
+  <name>CRM_Интерес</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <forms uuid="7c08a81c-12fa-4cb2-bc48-a1f27ba21e59" extendedConfigurationObject="45c5a51b-0bda-4306-81c4-aa00641341d3">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="95f8f74b-93d4-468c-9bf5-3070376aedfc" extendedConfigurationObject="f0900393-74aa-42c7-97cb-d0fa05fa1189">
+    <name>ФормаДокументаНовая</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

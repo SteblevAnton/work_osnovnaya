@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="160d5b40-1b43-4437-8404-880ddbd5fe94">
+  <producedTypes>
+    <objectType typeId="7ce692b1-b641-41b5-90a9-68dc830ecb63" valueTypeId="47b530e9-cb18-48e7-9f0f-b1e44b4af3f0"/>
+    <managerType typeId="da509eaa-263a-4413-a9c7-37b9b40dd2f0" valueTypeId="4704da76-4fb8-4203-9028-e070d57c0214"/>
+  </producedTypes>
+  <name>cbr_ИТС_Расождения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расхождения ИТС</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.cbr_ИТС_Расождения.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="78444e8b-1d1e-4c09-a1b4-5df732d2beda">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

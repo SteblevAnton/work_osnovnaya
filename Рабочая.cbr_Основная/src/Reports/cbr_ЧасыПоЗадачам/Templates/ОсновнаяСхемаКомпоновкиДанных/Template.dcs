@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Задача</dataPath>
+			<field>Задача</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Период</dataPath>
+			<field>Период</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерСтроки</dataPath>
+			<field>НомерСтроки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Сотрудник</dataPath>
+			<field>Сотрудник</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Регистратор</dataPath>
+			<field>Регистратор</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасыНаПредпродаже</dataPath>
+			<field>ЧасыНаПредпродаже</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Активность</dataPath>
+			<field>Активность</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасыВРаботе</dataPath>
+			<field>ЧасыВРаботе</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасыОбработанные</dataPath>
+			<field>ЧасыОбработанные</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗакрытоРеализациями</dataPath>
+			<field>ЗакрытоРеализациями</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТекущийСтатус</dataPath>
+			<field>ТекущийСтатус</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СотрудникПодразделение</dataPath>
+			<field>СотрудникПодразделение</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасовЗаСчетКомпании</dataPath>
+			<field>ЧасовЗаСчетКомпании</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасовЗачтено</dataPath>
+			<field>ЧасовЗачтено</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.Период КАК Период,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.Регистратор КАК Регистратор,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.НомерСтроки КАК НомерСтроки,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.Активность КАК Активность,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.Сотрудник КАК Сотрудник,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.Задача КАК Задача,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасыНаПредпродаже КАК ЧасыНаПредпродаже,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасыВРаботе КАК ЧасыВРаботе,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасыОбработанные КАК ЧасыОбработанные,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасовЗачтено КАК ЧасовЗачтено,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасовЗаСчетКомпании КАК ЧасовЗаСчетКомпании,
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЗакрытоРеализациями КАК ЗакрытоРеализациями,
+	ЗадачиОВ_ТекущееСостояниеЗадач.ТекущийСтатус КАК ТекущийСтатус
+ИЗ
+	РегистрСведений.ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам КАК ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ЗадачиОВ_ТекущееСостояниеЗадач КАК ЗадачиОВ_ТекущееСостояниеЗадач
+		ПО ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.Задача = ЗадачиОВ_ТекущееСостояниеЗадач.Задача
+ГДЕ
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.Период МЕЖДУ &amp;ДатаНачало И &amp;ДатаОкончание
+	И ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЗакрытоРеализациями + ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасыОбработанные + ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасыВРаботе + ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасыНаПредпродаже + ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасовЗачтено + ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.ЧасовЗаСчетКомпании &gt; 0
+{ГДЕ
+	ЗадачиОВ_КоличествоЧасовСотрудниковПоЗадачам.Сотрудник.Подразделение.*}</query>
+	</dataSet>
+	<calculatedField>
+		<dataPath>ИтогоЧасов</dataPath>
+		<expression>ЧасыОбработанные+ЗакрытоРеализациями+ЧасовЗаСчетКомпании+ЧасовЗачтено</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Итого часов</v8:content>
+			</v8:item>
+		</title>
+	</calculatedField>
+	<totalField>
+		<dataPath>ИтогоЧасов</dataPath>
+		<expression>Сумма(ИтогоЧасов)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧасыВРаботе</dataPath>
+		<expression>Сумма(ЧасыВРаботе)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧасыНаПредпродаже</dataPath>
+		<expression>Сумма(ЧасыНаПредпродаже)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧасыОбработанные</dataPath>
+		<expression>Сумма(ЧасыОбработанные)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЗакрытоРеализациями</dataPath>
+		<expression>Сумма(ЗакрытоРеализациями)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧасовЗачтено</dataPath>
+		<expression>Сумма(ЧасовЗачтено)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧасовЗаСчетКомпании</dataPath>
+		<expression>Сумма(ЧасовЗаСчетКомпании)</expression>
+	</totalField>
+	<parameter>
+		<name>ДатаНачало</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата начало</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>Date</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;ПериодОтчета.ДатаНачала</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>ДатаОкончание</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата окончание</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>Date</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;ПериодОтчета.ДатаОкончания</expression>
+		<availableAsField>false</availableAsField>
+	</parameter>
+	<parameter>
+		<name>ПериодОтчета</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период отчета</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+		<denyIncompleteValues>true</denyIncompleteValues>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Количество часов по задачам</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Задача</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ИтогоЧасов</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemFolder">
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Готово</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ЗакрытоРеализациями</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ЧасыОбработанные</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ЧасовЗачтено</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ЧасовЗаСчетКомпании</dcsset:field>
+					</dcsset:item>
+					<dcsset:placement>Auto</dcsset:placement>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЧасыВРаботе</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЧасыНаПредпродаже</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">СотрудникПодразделение</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>11e43828-b2f2-41df-ad27-fd838b144811</dcsset:userSettingID>
+					<dcsset:userSettingPresentation xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+					</dcsset:userSettingPresentation>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПериодОтчета</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">ThisMonth</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>db9b4f1b-f1b1-4d76-9bd9-3ff8543b8259</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МакетОформления</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Арктика</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Сотрудник</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

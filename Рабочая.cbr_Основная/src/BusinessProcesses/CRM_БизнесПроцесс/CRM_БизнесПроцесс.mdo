@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:BusinessProcess xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c7268c7e-3031-4f4f-8983-f7680528c589" extendedConfigurationObject="2e54f0dd-38e6-4405-bcf2-3c0e76f14858">
+  <producedTypes>
+    <objectType typeId="cd8842d1-687e-4000-91e9-068f7359d2f7" valueTypeId="317e2b89-141d-415a-9061-2f621263e9c2"/>
+    <refType typeId="502f9349-6b37-4ecd-bd82-684396ad5fe4" valueTypeId="ac687936-875f-4a6d-a415-f6f026bcb30f"/>
+    <selectionType typeId="12052171-e814-4fc8-b0bd-1037bb754e26" valueTypeId="607a2d97-dffb-4ae1-aeea-27dc6370579f"/>
+    <listType typeId="8b212889-6437-4d37-b47c-34f28bd246af" valueTypeId="ba8431e9-beb2-46a7-92b2-104d71b9f545"/>
+    <managerType typeId="10165b40-0d21-4499-a571-ab9498841eeb" valueTypeId="2174cc43-6848-4bde-b1d5-87e9dce84dca"/>
+    <routePointRef typeId="4ea49bb2-7c2b-410a-b958-1ef75d6a2226" valueTypeId="434532e6-1cdd-4239-9da7-9fea08a4da80"/>
+  </producedTypes>
+  <name>CRM_БизнесПроцесс</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:BusinessProcessExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <commands uuid="33e4aa18-7267-45fe-8400-d1d976dddc26" extendedConfigurationObject="78cfc4c3-fc7a-4120-a6bd-6d2e07389fb4">
+    <name>ЗапуститьПроизвольныйБизнесПроцесс</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicCommandExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <group>Checked</group>
+      <commandParameterTypeExtension/>
+    </extension>
+    <group>FormCommandBarImportant</group>
+  </commands>
+</mdclass:BusinessProcess>

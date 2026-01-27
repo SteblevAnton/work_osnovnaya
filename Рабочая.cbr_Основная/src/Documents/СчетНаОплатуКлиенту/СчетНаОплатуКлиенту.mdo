@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="211e764e-8cdf-4b3a-8a28-7117a92af671" extendedConfigurationObject="7deae7a3-c5c6-4e3a-8a69-ee8c92e40c9a">
+  <producedTypes>
+    <objectType typeId="1bf95fcd-31e6-4cf5-97c0-022f6729f179" valueTypeId="bb96a55d-388e-45d7-995a-b8f099a85538"/>
+    <refType typeId="9301488d-4713-4204-bcfe-50b358675b74" valueTypeId="12143f52-9535-4f00-8a8e-fb15e1b0becd"/>
+    <selectionType typeId="6d937d2d-ecc0-4b29-88d4-9acc2b037693" valueTypeId="c2e55dda-f885-4475-a32e-48026dc7667c"/>
+    <listType typeId="fc2975af-9ae7-471a-978d-b8b598233620" valueTypeId="814b527c-d27e-465d-9689-cc9b585b3172"/>
+    <managerType typeId="af0ab977-aaa6-4611-96e2-5dbe501a63d6" valueTypeId="901ded60-ac17-466f-940e-a52327ed2582"/>
+  </producedTypes>
+  <name>СчетНаОплатуКлиенту</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="9a1de6f5-6754-4918-a313-be62c35699c3" extendedConfigurationObject="48876d2d-87a7-4c77-b562-b9a9898fa734">
+    <name>ФормаСозданияСчетовНаОплату</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

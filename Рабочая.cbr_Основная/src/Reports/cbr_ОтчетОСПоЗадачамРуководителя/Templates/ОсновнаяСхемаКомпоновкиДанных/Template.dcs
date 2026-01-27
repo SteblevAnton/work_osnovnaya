@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Дата</dataPath>
+			<field>Дата</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+				<dcscom:required>true</dcscom:required>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Этап</dataPath>
+			<field>Этап</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Задачи</dataPath>
+			<field>Задачи</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+				<dcscom:required>true</dcscom:required>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Период</dataPath>
+			<field>Период</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидДня</dataPath>
+			<field>ВидДня</field>
+			<role>
+				<dcscom:required>true</dcscom:required>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОкончания</dataPath>
+			<field>ДатаОкончания</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Исполнитель</dataPath>
+			<field>Исполнитель</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Выполнил</dataPath>
+			<field>Выполнил</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПричинаПереносаОтмены</dataPath>
+			<field>ПричинаПереносаОтмены</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаСледующегоДействия</dataPath>
+			<field>ДатаСледующегоДействия</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаСогласованиеСтарт</dataPath>
+			<field>ДатаСогласованиеСтарт</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОписаниеСледующегоДействия</dataPath>
+			<field>ОписаниеСледующегоДействия</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаВыполнения</dataPath>
+			<field>ДатаВыполнения</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Комментарий</dataPath>
+			<field>Комментарий</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаСогласованиеФиниш</dataPath>
+			<field>ДатаСогласованиеФиниш</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Просрочено</dataPath>
+			<field>Просрочено</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Приступил</dataPath>
+			<field>Приступил</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ИдентификаторЭтапа</dataPath>
+			<field>ИдентификаторЭтапа</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЧасыПропорционально</dataPath>
+			<field>ЧасыПропорционально</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаСтартаРабот</dataPath>
+			<field>ДатаСтартаРабот</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидРаботы</dataPath>
+			<field>ВидРаботы</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТипДействия</dataPath>
+			<field>ТипДействия</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтменаСогласование</dataPath>
+			<field>ОтменаСогласование</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЭтоЗвонок</dataPath>
+			<field>ЭтоЗвонок</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЭффективныеЧасы</dataPath>
+			<field>ЭффективныеЧасы</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗапретНаИзменениеНачальныхДанных</dataPath>
+			<field>ЗапретНаИзменениеНачальныхДанных</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЦБР_ОтчетОПроделаннойРаботе</dataPath>
+			<field>ЦБР_ОтчетОПроделаннойРаботе</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Пользователь</dataPath>
+			<field>Пользователь</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пользователь</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:required>true</dcscom:required>
+			</role>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ДанныеПроизводственногоКалендаря.Дата КАК Дата,
+	ДанныеПроизводственногоКалендаря.ВидДня КАК ВидДня
+ПОМЕСТИТЬ ДанныеКалендаря
+ИЗ
+	РегистрСведений.ДанныеПроизводственногоКалендаря КАК ДанныеПроизводственногоКалендаря
+ГДЕ
+	ДанныеПроизводственногоКалендаря.Дата МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Пользователи.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВТПользователи
+ИЗ
+	Справочник.Пользователи КАК Пользователи
+ГДЕ
+	Пользователи.Подразделение = &amp;ПодразделениеРуководителя
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ИсторияДействийОтветственного.Период КАК Период,
+	ИсторияДействийОтветственного.Задачи КАК Задачи,
+	ИсторияДействийОтветственного.Исполнитель КАК Исполнитель,
+	ИсторияДействийОтветственного.Этап КАК Этап,
+	ИсторияДействийОтветственного.Выполнил КАК Выполнил,
+	ИсторияДействийОтветственного.ДатаСледующегоДействия КАК ДатаСледующегоДействия,
+	ИсторияДействийОтветственного.ОписаниеСледующегоДействия КАК ОписаниеСледующегоДействия,
+	ИсторияДействийОтветственного.ДатаВыполнения КАК ДатаВыполнения,
+	ИсторияДействийОтветственного.Комментарий КАК Комментарий,
+	ИсторияДействийОтветственного.ДатаОкончания КАК ДатаОкончания,
+	ИсторияДействийОтветственного.Просрочено КАК Просрочено,
+	ИсторияДействийОтветственного.Приступил КАК Приступил,
+	ИсторияДействийОтветственного.ДатаСтартаРабот КАК ДатаСтартаРабот,
+	ИсторияДействийОтветственного.ДатаСогласованиеСтарт КАК ДатаСогласованиеСтарт,
+	ИсторияДействийОтветственного.ДатаСогласованиеФиниш КАК ДатаСогласованиеФиниш,
+	ИсторияДействийОтветственного.ВидРаботы КАК ВидРаботы,
+	ИсторияДействийОтветственного.ТипДействия КАК ТипДействия,
+	ИсторияДействийОтветственного.ОтменаСогласование КАК ОтменаСогласование,
+	ИсторияДействийОтветственного.ЭтоЗвонок КАК ЭтоЗвонок,
+	ИсторияДействийОтветственного.ЭффективныеЧасы КАК ЭффективныеЧасы,
+	ИсторияДействийОтветственного.ПричинаПереносаОтмены КАК ПричинаПереносаОтмены,
+	ИсторияДействийОтветственного.ЧасыПропорционально КАК ЧасыПропорционально,
+	ИсторияДействийОтветственного.ЗапретНаИзменениеНачальныхДанных КАК ЗапретНаИзменениеНачальныхДанных,
+	ИсторияДействийОтветственного.ИдентификаторЭтапа КАК ИдентификаторЭтапа,
+	ИсторияДействийОтветственного.ЦБР_ОтчетОПроделаннойРаботе КАК ЦБР_ОтчетОПроделаннойРаботе
+ПОМЕСТИТЬ ИсторииДействий
+ИЗ
+	РегистрСведений.ИсторияДействийОтветственного КАК ИсторияДействийОтветственного
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ._центрЗадачаОВ КАК _центрЗадачаОВ
+		ПО (ИсторияДействийОтветственного.Задачи = _центрЗадачаОВ.Ссылка)
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.Пользователи КАК Пользователи
+		ПО (ИсторияДействийОтветственного.Исполнитель = Пользователи.Ссылка)
+ГДЕ
+	ИсторияДействийОтветственного.ДатаСледующегоДействия МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+	И _центрЗадачаОВ.Аутсорс = ИСТИНА
+	И Пользователи.Подразделение = &amp;ПодразделениеРуководителя
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ДанныеКалендаря.Дата КАК Дата,
+	ДанныеКалендаря.ВидДня КАК ВидДня,
+	ВТПользователи.Ссылка КАК Пользователь
+ПОМЕСТИТЬ ДанныеКалендаряПоПользователям
+ИЗ
+	ДанныеКалендаря КАК ДанныеКалендаря
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТПользователи КАК ВТПользователи
+		ПО (ИСТИНА)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ДанныеКалендаряПоПользователям.Дата КАК Дата,
+	ДанныеКалендаряПоПользователям.ВидДня КАК ВидДня,
+	ДанныеКалендаряПоПользователям.Пользователь КАК Пользователь,
+	ИсторииДействий.Период КАК Период,
+	ИсторииДействий.Задачи КАК Задачи,
+	ИсторииДействий.Исполнитель КАК Исполнитель,
+	ИсторииДействий.Этап КАК Этап,
+	ИсторииДействий.Выполнил КАК Выполнил,
+	ИсторииДействий.ДатаСледующегоДействия КАК ДатаСледующегоДействия,
+	ИсторииДействий.ОписаниеСледующегоДействия КАК ОписаниеСледующегоДействия,
+	ИсторииДействий.ДатаВыполнения КАК ДатаВыполнения,
+	ИсторииДействий.Комментарий КАК Комментарий,
+	ИсторииДействий.ДатаОкончания КАК ДатаОкончания,
+	ИсторииДействий.Просрочено КАК Просрочено,
+	ИсторииДействий.Приступил КАК Приступил,
+	ИсторииДействий.ДатаСтартаРабот КАК ДатаСтартаРабот,
+	ИсторииДействий.ДатаСогласованиеСтарт КАК ДатаСогласованиеСтарт,
+	ИсторииДействий.ДатаСогласованиеФиниш КАК ДатаСогласованиеФиниш,
+	ИсторииДействий.ВидРаботы КАК ВидРаботы,
+	ИсторииДействий.ТипДействия КАК ТипДействия,
+	ИсторииДействий.ОтменаСогласование КАК ОтменаСогласование,
+	ИсторииДействий.ЭтоЗвонок КАК ЭтоЗвонок,
+	ИсторииДействий.ЭффективныеЧасы КАК ЭффективныеЧасы,
+	ИсторииДействий.ПричинаПереносаОтмены КАК ПричинаПереносаОтмены,
+	ИсторииДействий.ЧасыПропорционально КАК ЧасыПропорционально,
+	ИсторииДействий.ЗапретНаИзменениеНачальныхДанных КАК ЗапретНаИзменениеНачальныхДанных,
+	ИсторииДействий.ИдентификаторЭтапа КАК ИдентификаторЭтапа,
+	ИсторииДействий.ЦБР_ОтчетОПроделаннойРаботе КАК ЦБР_ОтчетОПроделаннойРаботе
+ИЗ
+	ДанныеКалендаряПоПользователям КАК ДанныеКалендаряПоПользователям
+		ЛЕВОЕ СОЕДИНЕНИЕ ИсторииДействий КАК ИсторииДействий
+		ПО ДанныеКалендаряПоПользователям.Пользователь = ИсторииДействий.Исполнитель 
+			И ДанныеКалендаряПоПользователям.Дата = НАЧАЛОПЕРИОДА(ИсторииДействий.ДатаСледующегоДействия, ДЕНЬ) 
+;</query>
+	</dataSet>
+	<totalField>
+		<dataPath>Комментарий</dataPath>
+		<expression>СОЕДИНИТЬСТРОКИ(МАССИВ(Комментарий))</expression>
+		<group>Пользователь</group>
+	</totalField>
+	<totalField>
+		<dataPath>Задачи</dataPath>
+		<expression>СОЕДИНИТЬСТРОКИ(МАССИВ(Задачи))</expression>
+		<group>Пользователь</group>
+	</totalField>
+	<parameter>
+		<name>ДатаОкончания</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата окончания</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаОкончания</expression>
+	</parameter>
+	<parameter>
+		<name>ДатаНачала</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата начала</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаНачала</expression>
+	</parameter>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ПодразделениеРуководителя</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Подразделение руководителя</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:TypeId>92fb25e9-5b34-4411-b876-cd83fa55a6e0</v8:TypeId>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+		<use>Always</use>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>ОСПоПодразделениямРуководителя</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Отчет ОС по подразделениям (ЦБР)</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+					<dcsset:userSettingID>abe61cea-438d-40c9-93ac-6d03ffbda30f</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПодразделениеРуководителя</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>c9452d71-cb6c-433b-b592-821659a76897</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:use>false</dcsset:use>
+					<dcsset:selection/>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ВидДня</dcsset:left>
+							<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.ВидыДнейПроизводственногоКалендаря.Рабочий</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветФона</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#FF0000</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#FFFFFF</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьПараметрыДанных</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Дата</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemField">
+						<dcsset:field>Дата</dcsset:field>
+						<dcsset:orderType>Asc</dcsset:orderType>
+					</dcsset:item>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Дата</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:conditionalAppearance>
+					<dcsset:item>
+						<dcsset:use>false</dcsset:use>
+						<dcsset:selection>
+							<dcsset:item>
+								<dcsset:field>Дата</dcsset:field>
+							</dcsset:item>
+						</dcsset:selection>
+						<dcsset:filter>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">ВидДня</dcsset:left>
+								<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.ВидыДнейПроизводственногоКалендаря.Рабочий</dcsset:right>
+							</dcsset:item>
+						</dcsset:filter>
+						<dcsset:appearance>
+							<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+								<dcscor:parameter>ЦветФона</dcscor:parameter>
+								<dcscor:value xsi:type="v8ui:Color">#FF0000</dcscor:value>
+							</dcscor:item>
+							<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+								<dcscor:parameter>ЦветТекста</dcscor:parameter>
+								<dcscor:value xsi:type="v8ui:Color">#FFFFFF</dcscor:value>
+							</dcscor:item>
+						</dcsset:appearance>
+					</dcsset:item>
+				</dcsset:conditionalAppearance>
+				<dcsset:outputParameters>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:use>false</dcscor:use>
+						<dcscor:parameter>ВариантИспользованияГруппировки</dcscor:parameter>
+						<dcscor:value xsi:type="dcsset:DataCompositionGroupUseVariant">AdditionalInformation</dcscor:value>
+					</dcscor:item>
+				</dcsset:outputParameters>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Пользователь</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>Пользователь</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Пользователь</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Задачи</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Комментарий</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:conditionalAppearance>
+						<dcsset:item>
+							<dcsset:selection>
+								<dcsset:item>
+									<dcsset:field>Пользователь</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>Комментарий</dcsset:field>
+								</dcsset:item>
+								<dcsset:item>
+									<dcsset:field>Задачи</dcsset:field>
+								</dcsset:item>
+							</dcsset:selection>
+							<dcsset:filter>
+								<dcsset:item xsi:type="dcsset:FilterItemComparison">
+									<dcsset:left xsi:type="dcscor:Field">Комментарий</dcsset:left>
+									<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+								</dcsset:item>
+							</dcsset:filter>
+							<dcsset:appearance>
+								<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+									<dcscor:parameter>ЦветФона</dcscor:parameter>
+									<dcscor:value xsi:type="v8ui:Color">#FFBEB1</dcscor:value>
+								</dcscor:item>
+							</dcsset:appearance>
+							<dcsset:useInHierarchicalGroup>DontUse</dcsset:useInHierarchicalGroup>
+							<dcsset:useInOverall>DontUse</dcsset:useInOverall>
+							<dcsset:useInFieldsHeader>DontUse</dcsset:useInFieldsHeader>
+							<dcsset:useInHeader>DontUse</dcsset:useInHeader>
+							<dcsset:useInParameters>DontUse</dcsset:useInParameters>
+							<dcsset:useInFilter>DontUse</dcsset:useInFilter>
+							<dcsset:useInResourceFieldsHeader>DontUse</dcsset:useInResourceFieldsHeader>
+							<dcsset:useInOverallHeader>DontUse</dcsset:useInOverallHeader>
+							<dcsset:useInOverallResourceFieldsHeader>DontUse</dcsset:useInOverallResourceFieldsHeader>
+						</dcsset:item>
+					</dcsset:conditionalAppearance>
+					<dcsset:outputParameters>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:use>false</dcscor:use>
+							<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+							<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+						</dcscor:item>
+					</dcsset:outputParameters>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:use>false</dcsset:use>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Пользователь</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Задачи</dcsset:field>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:SelectedItemField">
+								<dcsset:field>Комментарий</dcsset:field>
+							</dcsset:item>
+						</dcsset:selection>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb86318b-0934-402a-8830-f2e3a6e672e7">
+  <name>cbr_ОсновнаяБазоваяРоль</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основная базовая роль (cbr)</value>
+  </synonym>
+</mdclass:Role>

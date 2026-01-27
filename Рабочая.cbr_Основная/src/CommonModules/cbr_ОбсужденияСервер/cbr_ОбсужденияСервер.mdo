@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3d4c3ae9-0c2b-4386-886a-5547fc41fc61">
+  <name>cbr_ОбсужденияСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обсуждения сервер</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

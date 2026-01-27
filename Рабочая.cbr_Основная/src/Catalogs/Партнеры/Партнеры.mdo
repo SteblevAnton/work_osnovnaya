@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4646e548-c016-4908-b112-87907deeca85" extendedConfigurationObject="bf75bcc5-82ee-4bd0-89e1-420b42c99454">
+  <producedTypes>
+    <objectType typeId="b5e0da8c-2964-4cad-b718-74d02221fe92" valueTypeId="79a5ed2a-2cfc-46d2-8f96-0af3aae37e77"/>
+    <refType typeId="e8255573-52e4-442d-8f2f-2a992158b61f" valueTypeId="ce8a1517-1346-4580-b08d-718b4818209e"/>
+    <selectionType typeId="69cdd9c2-bf3f-4b97-8405-9aab7c30b0cb" valueTypeId="a7ced842-e429-4507-93dc-6d267b1699c9"/>
+    <listType typeId="47300854-be7b-4b09-864d-ff64e7ee8e0d" valueTypeId="779a11eb-dcc0-4342-af82-cbe5bf8be9b5"/>
+    <managerType typeId="bf767b40-460f-487a-9faa-3f1428c59cdb" valueTypeId="59eadaa5-bebd-4db2-ab99-75f895b20f3e"/>
+  </producedTypes>
+  <name>Партнеры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="f1ec4a08-38a0-40aa-829e-f0cd6169e0e4" extendedConfigurationObject="15129227-940f-4f10-b0b5-7995779ae66f">
+    <name>CRM_Модуль_ФормаЭлементаРеквизитыКонтрагентаНовая</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

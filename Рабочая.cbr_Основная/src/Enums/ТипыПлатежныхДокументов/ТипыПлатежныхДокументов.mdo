@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ef852a58-b4ef-4e62-821a-ec3c7f21a6bd" extendedConfigurationObject="4887c475-078a-4051-b040-ac6f30e8eb9e">
+  <producedTypes>
+    <refType typeId="ecdcf17c-1f45-4db2-8642-8a0b261fd086" valueTypeId="6ffb81bb-0194-409a-aca3-6eb4ec581146"/>
+    <listType typeId="73de6ee9-6904-408c-9759-2fc79a08e6c4" valueTypeId="b5d38f15-28ca-4303-aeda-812f0b3026d6"/>
+    <managerType typeId="f4efd5ab-fbce-4eb0-9e62-569be2b76747" valueTypeId="4ad18843-7289-46a1-aa4a-cbb1a2682921"/>
+  </producedTypes>
+  <name>ТипыПлатежныхДокументов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="6fbc9d8e-a600-4cc4-b853-23ffff17613a" extendedConfigurationObject="52e2447a-be26-4bca-bd53-ef50d82f1ad4">
+    <name>ПлатежноеПоручение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="e633622e-9bbf-4ae2-ae13-b586389dbf81" extendedConfigurationObject="3ebc8a60-7408-4367-b8b8-f6eeb3a9e1c2">
+    <name>ИнкассовоеПоручение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="aee38e9e-7c71-40c3-b965-aa3f145be1dd" extendedConfigurationObject="6cbec0fd-13bf-4228-9b4c-ff8926bd4b46">
+    <name>ПлатежноеТребование</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="031c8544-b592-4274-83a0-d9bad6a66757" extendedConfigurationObject="be5c27fb-4302-459a-97c4-74cd2dff2590">
+    <name>ПлатежныйОрдер</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="f0193faf-9c2a-451e-a1c8-f969a0ff4af9" extendedConfigurationObject="0d669534-eb6b-4fcd-8170-2cb42a136850">
+    <name>БанковскийОрдер</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="7a475a73-9905-4132-a6a9-fcd1ce527b7d" extendedConfigurationObject="9aa96fc1-9c88-4c80-a8f5-09bbbbb0d5b5">
+    <name>РаспоряжениеОбОбязательнойПродаже</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

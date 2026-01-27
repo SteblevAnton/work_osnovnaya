@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="02d9c365-ed48-4716-8bd5-accbe1c17296" extendedConfigurationObject="1ceef4a2-6b58-45a0-8a75-bb6e3004590f">
+  <producedTypes>
+    <objectType typeId="2f829597-94d8-4ee4-b8c8-0548dc7e6dc3" valueTypeId="b97dab1c-ca83-4b9b-9118-4e41454e28ea"/>
+    <refType typeId="200bfdf0-02ef-4077-b5f2-9e4fb60ce9f7" valueTypeId="fff1cf2d-750a-4e3e-a4fa-e72aca8986ff"/>
+    <selectionType typeId="04b4071d-a031-495c-b388-77a07503bb99" valueTypeId="2b4f8fa4-3800-4da8-9df0-f35c3817d6b3"/>
+    <listType typeId="fc8115c9-97eb-41b3-9961-95138ab9a6ac" valueTypeId="0495dc9a-8955-415b-b17f-84c869c2c8a5"/>
+    <managerType typeId="1a56e38d-3528-486b-9443-c0aaa8a94a0c" valueTypeId="356beed5-1ed8-4981-9ca3-d0cd97130932"/>
+  </producedTypes>
+  <name>ЗаказКлиента</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <registerRecords>AccumulationRegister.cbr_ОстаткиЧасовДляРеализацииУПР</registerRecords>
+  <registerRecords>AccumulationRegister.cbr_ОжидаемыеОплаты</registerRecords>
+  <forms uuid="8b04b977-34d2-48bd-9e29-c723d193d76c" extendedConfigurationObject="be5457cf-0707-477b-bd1d-257c85cd70d5">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

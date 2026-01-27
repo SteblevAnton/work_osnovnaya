@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="597e56ce-26c0-46d4-8074-7e2691aab6fb" extendedConfigurationObject="de02f06b-96af-4ac4-ab9b-ae5e83967216">
+  <producedTypes>
+    <objectType typeId="a993358c-98d2-42f9-a990-42bf2514ee50" valueTypeId="b05ecbe0-a7fb-4448-b19a-2194546a9edf"/>
+    <refType typeId="fb684078-c82e-4a48-a0bd-21ea77214956" valueTypeId="05a4c4b2-7551-4ecb-a6d9-ecf68aa74047"/>
+    <selectionType typeId="baa4217a-b629-4465-b2e8-9c849122575c" valueTypeId="c2bf82b0-de2c-4119-990f-3a6c85c4d7dc"/>
+    <listType typeId="5535c41f-bd0a-447d-8c17-e63e2fe92d2c" valueTypeId="d7969de7-c5c6-497d-acde-1acb1be5d030"/>
+    <managerType typeId="f08f83d2-44cd-473d-a4ce-46c35ea37f66" valueTypeId="d929d031-aa53-4b5a-a41f-b53946f87cf5"/>
+  </producedTypes>
+  <name>CRM_ВидыВзаимодействий</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="1de928dc-579c-4399-957b-419c437e80c9" extendedConfigurationObject="f684900d-e682-4ef0-8ec5-9a78ecd9bde4">
+    <name>ФормаВыбора</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

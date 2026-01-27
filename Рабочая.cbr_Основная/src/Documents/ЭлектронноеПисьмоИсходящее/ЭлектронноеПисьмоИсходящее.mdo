@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0b329b8b-da5d-4db6-8ba4-f49ea5c35b6c" extendedConfigurationObject="8f2b8a8e-4cd3-45e3-89ae-1cc4bd0ff30a">
+  <producedTypes>
+    <objectType typeId="5ec11ce0-e8f2-48b6-a999-0d2d344b49d6" valueTypeId="f00c6673-6a09-4839-b399-d5339896c0e2"/>
+    <refType typeId="b469ef87-510b-425d-9ed5-ec425d29308d" valueTypeId="2100c260-f2d4-4117-98da-189c0d17cb78"/>
+    <selectionType typeId="30686abd-9945-4eba-93a8-32e7c4db73f1" valueTypeId="463aa9f9-6537-4e63-badc-e100cf00531b"/>
+    <listType typeId="04178670-5458-413b-9458-304cf9a63664" valueTypeId="6aa73ebb-da6e-413f-a683-97270ec322bd"/>
+    <managerType typeId="6035462f-beeb-4d32-9e8b-2326e9689d27" valueTypeId="016cea14-2b1f-40f6-b351-292cc7f08dfa"/>
+  </producedTypes>
+  <name>ЭлектронноеПисьмоИсходящее</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="19e832c4-2da8-4875-b0ea-766f6551e180" extendedConfigurationObject="e16b931a-86b3-413f-a330-7b6f835e2da7">
+  <producedTypes>
+    <objectType typeId="52430cde-6320-4eb8-bd98-a1935ca8ba50" valueTypeId="fcf04bcd-df2e-4cab-92aa-a721259c3f2c"/>
+    <refType typeId="b835bc89-c318-46ca-9a31-87821a3c1252" valueTypeId="08cfe33e-746e-44b8-8577-b4e5e6078ff8"/>
+    <selectionType typeId="1c487bbf-4695-41f9-83a2-c26c7fa20d96" valueTypeId="4a5c9147-ee30-4da2-a19c-a984be0de2b0"/>
+    <listType typeId="623110cd-aabe-4e7c-8db2-3fcc99605789" valueTypeId="e328dfe2-84d6-4223-b282-f40bcfa4bb2e"/>
+    <managerType typeId="da08fde7-ef13-4766-9c65-d774fe9e44e6" valueTypeId="12adead8-8dc6-43a0-865b-722a5e29d62a"/>
+  </producedTypes>
+  <name>ПриходныйКассовыйОрдер</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <registerRecords>AccumulationRegister.cbr_ОжидаемыеОплаты</registerRecords>
+  <registerRecords>AccumulationRegister._центрРезультатыПоказателей</registerRecords>
+  <forms uuid="8d4d8d7f-37fe-4a88-984d-7867012996d8" extendedConfigurationObject="e9f5a0cf-2a65-411d-be23-f19c3d3cbc7c">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>
