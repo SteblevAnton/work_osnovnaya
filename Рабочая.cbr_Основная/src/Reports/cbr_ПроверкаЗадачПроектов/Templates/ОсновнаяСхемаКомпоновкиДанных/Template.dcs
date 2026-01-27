@@ -17,33 +17,12 @@
 			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>Менеджер</dataPath>
-			<field>Менеджер</field>
-		</field>
-		<field xsi:type="DataSetFieldField">
 			<dataPath>Проект</dataPath>
 			<field>Проект</field>
-			<role>
-				<dcscom:dimension>true</dcscom:dimension>
-			</role>
-		</field>
-		<field xsi:type="DataSetFieldField">
-			<dataPath>РуководительМенеджера</dataPath>
-			<field>РуководительМенеджера</field>
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Руководитель менеджера</v8:content>
-				</v8:item>
-			</title>
-		</field>
-		<field xsi:type="DataSetFieldField">
-			<dataPath>Клиент</dataPath>
-			<field>Клиент</field>
-			<title xsi:type="v8:LocalStringType">
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Клиент</v8:content>
+					<v8:content>Проект</v8:content>
 				</v8:item>
 			</title>
 		</field>
@@ -58,34 +37,80 @@
 			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
+			<dataPath>Клиент</dataPath>
+			<field>Клиент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Клиент</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Менеджер</dataPath>
+			<field>Менеджер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Менеджер</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РуководительМенеджера</dataPath>
+			<field>РуководительМенеджера</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Руководитель менеджера</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
 			<dataPath>Подразделение</dataPath>
 			<field>Подразделение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделение</v8:content>
+				</v8:item>
+			</title>
 		</field>
 		<dataSource>ИсточникДанных1</dataSource>
-		<query>ВЫБРАТЬ
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	_центрЗадачаОВ.Ссылка КАК Задача,
+	_центрЗадачаОВ.Проект КАК Проект
+ПОМЕСТИТЬ втЗадачи
+ИЗ
+	Документ._центрЗадачаОВ КАК _центрЗадачаОВ
+ГДЕ
+	_центрЗадачаОВ.АутсорсПериод &lt;= &amp;ПериодКонец
+	И _центрЗадачаОВ.АутсорсПериод &gt;= &amp;ПериодНачало
+
+ИНДЕКСИРОВАТЬ ПО
+	Задача
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
 	cbr_РасписаниеПроектовСрезПоследних.Проект КАК Проект,
 	cbr_Проекты.Специалист1С КАК Специалист,
 	cbr_Проекты.Партнер КАК Клиент,
 	cbr_Проекты.Менеджер КАК Менеджер,
 	cbr_Проекты.Ответственный КАК РуководительМенеджера,
-	_центрЗадачаОВ.Ссылка КАК Задача,
+	втЗадачи.Задача КАК Задача,
 	Пользователи.Подразделение КАК Подразделение
 ИЗ
-	РегистрСведений.cbr_РасписаниеПроектов.СрезПоследних(
-			,
-			Период &lt;= &amp;ПериодКонец
-				И ДатаПо &gt;= &amp;ПериодНачало) КАК cbr_РасписаниеПроектовСрезПоследних
-		ЛЕВОЕ СОЕДИНЕНИЕ Документ._центрЗадачаОВ КАК _центрЗадачаОВ
-		ПО cbr_РасписаниеПроектовСрезПоследних.Проект = _центрЗадачаОВ.Проект
+	РегистрСведений.cbr_РасписаниеПроектов.СрезПоследних(, Период &lt;= &amp;ПериодКонец
+	И ДатаПо &gt;= &amp;ПериодНачало) КАК cbr_РасписаниеПроектовСрезПоследних
+		ЛЕВОЕ СОЕДИНЕНИЕ втЗадачи КАК втЗадачи
+		ПО cbr_РасписаниеПроектовСрезПоследних.Проект = втЗадачи.Проект
 		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.cbr_Проекты КАК cbr_Проекты
 			ЛЕВОЕ СОЕДИНЕНИЕ Справочник.cbr_Специалист1С КАК cbr_Специалист1С
 				ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Пользователи КАК Пользователи
 				ПО cbr_Специалист1С.Руководитель = Пользователи.Ссылка
 			ПО cbr_Проекты.Специалист1С = cbr_Специалист1С.Ссылка
-		ПО cbr_РасписаниеПроектовСрезПоследних.Проект = cbr_Проекты.Ссылка
-ГДЕ
-	_центрЗадачаОВ.АутсорсПериод &lt;= &amp;ПериодКонец
-	И _центрЗадачаОВ.АутсорсПериод &gt;= &amp;ПериодНачало</query>
+		ПО cbr_РасписаниеПроектовСрезПоследних.Проект = cbr_Проекты.Ссылка</query>
 	</dataSet>
 	<parameter>
 		<name>Период</name>
@@ -105,23 +130,6 @@
 		<useRestriction>true</useRestriction>
 	</parameter>
 	<parameter>
-		<name>ПериодКонец</name>
-		<title xsi:type="v8:LocalStringType">
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Период конец</v8:content>
-			</v8:item>
-		</title>
-		<valueType>
-			<v8:Type>xs:dateTime</v8:Type>
-			<v8:DateQualifiers>
-				<v8:DateFractions>DateTime</v8:DateFractions>
-			</v8:DateQualifiers>
-		</valueType>
-		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
-		<useRestriction>true</useRestriction>
-	</parameter>
-	<parameter>
 		<name>ПериодНачало</name>
 		<title xsi:type="v8:LocalStringType">
 			<v8:item>
@@ -129,13 +137,16 @@
 				<v8:content>Период начало</v8:content>
 			</v8:item>
 		</title>
-		<valueType>
-			<v8:Type>xs:dateTime</v8:Type>
-			<v8:DateQualifiers>
-				<v8:DateFractions>DateTime</v8:DateFractions>
-			</v8:DateQualifiers>
-		</valueType>
-		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ПериодКонец</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период конец</v8:content>
+			</v8:item>
+		</title>
 		<useRestriction>true</useRestriction>
 	</parameter>
 	<settingsVariant>
