@@ -68,6 +68,11 @@
   <styleItems>StyleItem.РезультатУспехЦвет</styleItems>
   <styleItems>StyleItem.ПросроченныеДанныеЦвет</styleItems>
   <styleItems>StyleItem.ИтогиФонГруппы</styleItems>
+  <styleItems>StyleItem.ЗаголовокГруппировкиОтчетаОДвиженияхДокументаШрифт</styleItems>
+  <styleItems>StyleItem.НеПринятыеКИсполнениюЗадачи</styleItems>
+  <styleItems>StyleItem.КолонкаЦенЗаполнятьПоДаннымИБ</styleItems>
+  <styleItems>StyleItem.CRM_ЦветФонаПодсказкиПомощника</styleItems>
+  <styleItems>StyleItem.ВидДняПроизводственногоКалендаряПредпраздничныйЦвет</styleItems>
   <commonPictures>CommonPicture.cbr_ПодсистемаВнедрение</commonPictures>
   <commonPictures>CommonPicture.cbr_ПодсистемаИТС</commonPictures>
   <commonPictures>CommonPicture.cbr_ПодсистемаКомерция</commonPictures>
@@ -128,6 +133,30 @@
   <commonPictures>CommonPicture.CRM_Важно</commonPictures>
   <commonPictures>CommonPicture.КоллекцияВариантыВажности</commonPictures>
   <commonPictures>CommonPicture.Сумма</commonPictures>
+  <commonPictures>CommonPicture.CRM_ВложенияКПисьму18</commonPictures>
+  <commonPictures>CommonPicture.CRM_ПодсистемаКалендарь_Такси</commonPictures>
+  <commonPictures>CommonPicture.CRM_ВходящееСобытие</commonPictures>
+  <commonPictures>CommonPicture.УстановитьСтатусЗаявкиКВозврату</commonPictures>
+  <commonPictures>CommonPicture.ОформитьПоРаспоряжению</commonPictures>
+  <commonPictures>CommonPicture.ВопросАвтору</commonPictures>
+  <commonPictures>CommonPicture.ОтменитьОперацию</commonPictures>
+  <commonPictures>CommonPicture.CRM_ПередатьДокумент</commonPictures>
+  <commonPictures>CommonPicture.CRM_Виджеты</commonPictures>
+  <commonPictures>CommonPicture.УдалитьИнформация</commonPictures>
+  <commonPictures>CommonPicture.ЗакрытьЗаявкуГосИС</commonPictures>
+  <commonPictures>CommonPicture.ИнтеграцияВключена</commonPictures>
+  <commonPictures>CommonPicture.CRM_ПиктограммаТрендаБезИзменений</commonPictures>
+  <commonPictures>CommonPicture.CRM_ЗапланироватьДействие32</commonPictures>
+  <commonPictures>CommonPicture.КоллекцияПиктограммСостоянияПоказателя</commonPictures>
+  <commonPictures>CommonPicture.КоллекцияСкрепка</commonPictures>
+  <commonPictures>CommonPicture.ВыгрузитьДополнительныйОтчетИлиОбработку</commonPictures>
+  <commonPictures>CommonPicture.ЗагрузитьДополнительныйОтчетИлиОбработку</commonPictures>
+  <commonPictures>CommonPicture.АдминистрированиеСервиса</commonPictures>
+  <commonPictures>CommonPicture.центр_пусто_выполнено_отменено</commonPictures>
+  <commonPictures>CommonPicture.ОткрытьВыбранныйФайл</commonPictures>
+  <commonPictures>CommonPicture.ПодобратьРаботы</commonPictures>
+  <commonPictures>CommonPicture.РазбитьСтроку</commonPictures>
+  <commonPictures>CommonPicture.ИнструкцииПоСделке</commonPictures>
   <roles>Role.cbr_ОсновнаяБазоваяРоль</roles>
   <roles>Role.cbr_ИзменениеАвтораРеализации</roles>
   <roles>Role.cbr_ИзменениеДоговоровКонтрагентов</roles>
