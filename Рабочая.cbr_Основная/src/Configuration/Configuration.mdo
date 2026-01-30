@@ -227,6 +227,7 @@
   <documents>Document.cbr_СобеседованияСпециалистов</documents>
   <documents>Document.cbr_РеализацияТоваровУслугУПР</documents>
   <documents>Document.ЗаявкаНаВозвратТоваровОтКлиента</documents>
+  <documents>Document.cbr_ВыходыНаПроект</documents>
   <enums>Enum.СпособыДоставки</enums>
   <enums>Enum.ТипыНалогообложенияНДС</enums>
   <enums>Enum.СтатусыДействияВидовЦен</enums>
