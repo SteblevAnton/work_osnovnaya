@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f2dd3361-0fa8-42ba-addd-6e2b035efdb2" extendedConfigurationObject="bf8543fc-ea5d-4422-80c5-e801f21b89fa">
+  <producedTypes>
+    <objectType typeId="e7ee8d6c-4321-4313-9a2c-f22e8ded4ab3" valueTypeId="e1cbc21e-1027-4650-a6aa-9124b8a8a7af"/>
+    <refType typeId="076a6f38-6d53-4658-85fb-a0c18a5a7d4f" valueTypeId="19220bfe-6195-4ae3-a1b3-2b817fe92fe2"/>
+    <selectionType typeId="3e588708-e03a-4d0c-81bc-7b226fbaf871" valueTypeId="fff18d05-094f-413f-af4c-1b911cf956f7"/>
+    <listType typeId="5e755ee0-d88b-4ffa-9a14-4ae0660a2941" valueTypeId="dac366d2-83ef-4d6b-bf20-e66e35a51a16"/>
+    <managerType typeId="057ee242-3ff7-4b35-b0ac-4c12e7260c43" valueTypeId="38ef5946-a2f1-467c-9e58-ac0874f1106c"/>
+  </producedTypes>
+  <name>cbr_ЗакрытияПроектов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Document>
