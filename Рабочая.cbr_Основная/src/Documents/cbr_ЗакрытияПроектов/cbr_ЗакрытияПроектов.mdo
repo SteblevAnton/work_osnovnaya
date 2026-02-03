@@ -14,4 +14,17 @@
     <objectModule>Extended</objectModule>
   </extension>
   <useStandardCommands>true</useStandardCommands>
+  <attributes uuid="00f199c8-5948-4cfc-9866-53b3078bd929" extendedConfigurationObject="e2ed6a0f-869c-4ed1-b4af-46d78b0e0fcb">
+    <name>ПричинаЗакрытия</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.cbr_ПричиныЗакрытияПроектов</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
 </mdclass:Document>

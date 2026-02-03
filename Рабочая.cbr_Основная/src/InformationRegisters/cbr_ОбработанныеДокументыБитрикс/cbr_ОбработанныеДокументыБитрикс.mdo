@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="efc952ea-3714-45e8-8ca0-876c286cb062">
+  <producedTypes>
+    <selectionType typeId="24e656e3-d69d-41c2-9451-b01fa5185f12" valueTypeId="5e006459-7d6c-447c-979c-c2172ccd652e"/>
+    <listType typeId="47074bf1-ff69-4352-867f-188658e11c2d" valueTypeId="4de5e27e-e7c5-4d8e-9f48-88d7504eaf56"/>
+    <managerType typeId="aebe4354-f585-4adb-8c9f-b9294c77c863" valueTypeId="c8f9d9ed-f156-442b-b390-8ca54e914370"/>
+    <recordSetType typeId="df775911-8343-4173-a5fe-9121772d0c93" valueTypeId="c0a1cb53-b2a3-46a7-b654-72ca2fd730db"/>
+    <recordKeyType typeId="d66b882f-63fe-40e9-9aa0-d63d5d951d8e" valueTypeId="d34bc56c-6f2d-4b90-8c0d-87524a97e39d"/>
+    <recordType typeId="47e4155e-3599-470a-a9fa-0100b2e81cfe" valueTypeId="b9f51666-6e5f-48a2-95ab-facbf366325d"/>
+    <recordManagerType typeId="6e794c69-8904-47a2-9ee8-151c733f266c" valueTypeId="6877c7a2-3a39-4644-b03d-9e868516ccb5"/>
+  </producedTypes>
+  <name>cbr_ОбработанныеДокументыБитрикс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработанные документы Битрикс</value>
+  </synonym>
+  <comment>центр Новиков О.И 03.02.2026 bitrix_37295</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="c0474e4e-b397-4749-a9ff-15776ce1a081">
+    <name>Источник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.cbr_ЗакрытияПроектов</types>
+      <types>DocumentRef.cbr_ВыходыНаПроект</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

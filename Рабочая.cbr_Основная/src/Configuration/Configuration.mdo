@@ -141,6 +141,8 @@
   <roles>Role.cbr_РуководительКО_Основная</roles>
   <roles>Role.cbr_ПросмотрТелемаркетингаВсехОтделов</roles>
   <roles>Role.cbr_АРМРеализации</roles>
+  <roles>Role._центрМенеджерНовый</roles>
+  <roles>Role._центрРуководительКОНовый</roles>
   <filterCriteria>FilterCriterion.cbr_СвязанныеДокументы</filterCriteria>
   <commonModules>CommonModule.cbr_Битрикс24_Привилегированный</commonModules>
   <commonModules>CommonModule.cbr_ДвиженияДокументов</commonModules>
@@ -214,6 +216,7 @@
   <catalogs>Catalog._центрСервисыИТС</catalogs>
   <catalogs>Catalog.CRM_СостоянияИнтересов</catalogs>
   <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.cbr_ПричиныЗакрытияПроектов</catalogs>
   <documents>Document._центрЗадачаОВ</documents>
   <documents>Document.CRM_Интерес</documents>
   <documents>Document.CRM_Телемаркетинг</documents>
@@ -288,6 +291,7 @@
   <dataProcessors>DataProcessor.ПоискДублейУправляемая</dataProcessors>
   <dataProcessors>DataProcessor.УдалениеОбъектовУниверсальнаяУправляемая</dataProcessors>
   <dataProcessors>DataProcessor.cbr_АРМ_Реализации</dataProcessors>
+  <informationRegisters>InformationRegister.cbr_ОбработанныеДокументыБитрикс</informationRegisters>
   <accumulationRegisters>AccumulationRegister._центрРезультатыПоказателей</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.cbr_ОжидаемыеОплаты</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister._центрЧасыКлиентов</accumulationRegisters>

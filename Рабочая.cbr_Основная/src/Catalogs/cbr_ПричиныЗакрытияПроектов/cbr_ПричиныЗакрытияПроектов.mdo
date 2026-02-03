@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7bf9e25b-90dc-42cc-87e0-6d2a7f5ff815" extendedConfigurationObject="142bb9bd-cba7-4a93-94ef-55aa49603c23">
+  <producedTypes>
+    <objectType typeId="c9400b97-c626-40c1-a898-6905bd56b923" valueTypeId="8174e0a5-3eeb-4485-8994-e3be1e37ce65"/>
+    <refType typeId="d7b457c7-0259-4a92-bad3-bd9a2c26b615" valueTypeId="dc0e791c-5525-4590-b7d5-7b4150140fe3"/>
+    <selectionType typeId="9ef12c41-048a-4620-9833-52459ea25f87" valueTypeId="6cd0d2ee-bcab-4ebb-bcb4-f2e7b25fb3b0"/>
+    <listType typeId="2ef31558-7af9-4a54-b9b4-b9dbf5bdaa6b" valueTypeId="2a317c55-9e58-4c12-bb50-6ad90df87d01"/>
+    <managerType typeId="5db35244-46b0-4b11-9436-c84751cbeb06" valueTypeId="6bb45a76-8a8e-4744-8fd9-8ca14c7775ae"/>
+  </producedTypes>
+  <name>cbr_ПричиныЗакрытияПроектов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <useStandardCommands>true</useStandardCommands>
+  <checkUnique>true</checkUnique>
+</mdclass:Catalog>
